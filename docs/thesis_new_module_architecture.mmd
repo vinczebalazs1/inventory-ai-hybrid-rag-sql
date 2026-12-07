@@ -1,0 +1,8 @@
+flowchart TB
+    A["PDF / DOCX feltöltése"] --> B["Docling<br/>Szöveg, szerkezet és forrásadatok"]
+    B --> C["LLM: mezőkinyerés<br/>majd szemantikus mezőmegfeleltetés"]
+    C --> D["Normalizálás és validáció<br/>Eszközcsoportosítás"]
+    D --> E["Jelöltkeresés<br/>és ellenőrzött rekordazonosítás"]
+    DB[("PostgreSQL")] -->|"Séma, kulcsok és rekordok<br/>csak olvasás"| E
+    E --> F["Mezőszintű összehasonlítás<br/>Szabályalapú javaslatkészítés"]
+    F --> G["Streamlit<br/>Emberi ellenőrzés és export"]

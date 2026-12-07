@@ -1,4 +1,5 @@
 """Public opt-in reconciliation API; document extraction and LLM calls are untouched."""
+# [AI7] Refined with Codex assistance.
 import hashlib
 import logging
 from time import perf_counter

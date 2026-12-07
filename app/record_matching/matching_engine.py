@@ -1,4 +1,5 @@
 """Deterministic, missing-aware ranking with explicit vetoes and abstention."""
+# [AI7] Code reviewed with Codex assistance.
 import json
 
 from .candidate_service import candidate_priority, name_similarity

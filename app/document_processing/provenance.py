@@ -1,4 +1,5 @@
 """Bind extracted occurrences to observed source spans and native parser cells."""
+# [AI7] Codex-assisted implementation.
 import re
 
 from .models import ExtractedField, Occurrence, ParsedDocument

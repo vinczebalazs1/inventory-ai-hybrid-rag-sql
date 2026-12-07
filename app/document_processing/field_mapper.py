@@ -1,4 +1,5 @@
 """Batch semantic mapping against the live file-based schema."""
+# [AI7] Codex-assisted implementation.
 import json
 import logging
 

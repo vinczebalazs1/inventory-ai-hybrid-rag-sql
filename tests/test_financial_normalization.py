@@ -1,4 +1,5 @@
 """Hungarian money units must not weaken the shared numeric grammar."""
+# [AI7] Test implementation with Codex assistance.
 import pytest
 
 from app.document_processing.models import MappedField, MappingResult

@@ -1,4 +1,5 @@
 """Real local parsing + explicitly stubbed LLM, separated from field contracts."""
+# [AI7] Test implementation with Codex assistance.
 import hashlib
 import io
 import json

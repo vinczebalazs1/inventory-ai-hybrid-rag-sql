@@ -1,0 +1,3300 @@
+{
+  "schema_version": 1,
+  "audit_date": "2026-11-15",
+  "language": "hu",
+  "audit_scope": "Meglévő források, AST, XML/JSON/CSV és naplók olvasása. Új teszt/benchmark/LLM/embedding/DB/Qdrant-művelet nélkül.",
+  "git": {
+    "branch": "main",
+    "current_head": "3d1b4db2c58826f0a54978a08676306ee198df23",
+    "working_tree_at_start": "clean",
+    "run_recorded_head": "a7bd4278aaa4a7da6aa7375ff1741c6e9107ab83",
+    "run_was_working_tree": true
+  },
+  "evidence_types": [
+    "VERIFIED_FROM_LOG",
+    "VERIFIED_FROM_SOURCE",
+    "VERIFIED_FROM_TEST",
+    "REPORTED_ONLY",
+    "USER_MANUAL_RESULT",
+    "NOT_AVAILABLE"
+  ],
+  "manifest_verification": {
+    "suite": {
+      "source": "evaluation/stabilization_2026-11-14/source_environment.json",
+      "files": 167,
+      "matched": 167,
+      "mismatches": []
+    },
+    "matching": {
+      "source": "evaluation/stabilization_2026-11-14/matching/matching_metrics.json",
+      "files": 85,
+      "matched": 85,
+      "mismatches": []
+    },
+    "clean": {
+      "source": "evaluation/stabilization_2026-11-14/clean_inventory/matching_postgres.json",
+      "files": 90,
+      "matched": 90,
+      "mismatches": []
+    },
+    "artifacts": {
+      "files": 12,
+      "matched": 12,
+      "mismatches": []
+    }
+  },
+  "environment": {
+    "evidence": "evaluation/stabilization_2026-11-14/source_environment.json",
+    "python": "3.11.9",
+    "packages": {
+      "accelerate": "1.15.0",
+      "altair": "5.5.0",
+      "annotated-doc": "0.0.4",
+      "annotated-types": "0.7.0",
+      "antlr4-python3-runtime": "4.9.3",
+      "anyio": "4.12.1",
+      "attrs": "26.1.0",
+      "beautifulsoup4": "4.15.0",
+      "blinker": "1.9.0",
+      "brotli": "1.2.0",
+      "cachetools": "6.2.6",
+      "certifi": "2026.2.25",
+      "charset-normalizer": "3.4.6",
+      "click": "8.3.1",
+      "colorama": "0.4.6",
+      "colorlog": "6.12.0",
+      "defusedxml": "0.7.1",
+      "dill": "0.4.1",
+      "distro": "1.9.0",
+      "doclang": "0.7.3",
+      "docling": "2.80.0",
+      "docling-core": "2.99.0",
+      "docling-ibm-models": "3.15.0",
+      "docling-parse": "5.11.0",
+      "et_xmlfile": "2.0.0",
+      "Faker": "40.39.0",
+      "fastapi": "0.136.1",
+      "filelock": "3.29.0",
+      "filetype": "1.2.0",
+      "fsspec": "2026.4.0",
+      "gitdb": "4.0.12",
+      "GitPython": "3.1.46",
+      "gradio": "6.14.0",
+      "gradio_client": "2.5.0",
+      "groovy": "0.1.2",
+      "grpcio": "1.78.0",
+      "h11": "0.16.0",
+      "h2": "4.3.0",
+      "hf-gradio": "0.4.1",
+      "hf-xet": "1.4.3",
+      "hpack": "4.1.0",
+      "httpcore": "1.0.9",
+      "httpx": "0.28.1",
+      "huggingface_hub": "0.36.2",
+      "hyperframe": "6.1.0",
+      "idna": "3.11",
+      "iniconfig": "2.3.0",
+      "Jinja2": "3.1.6",
+      "jiter": "0.13.0",
+      "jsonlines": "4.0.0",
+      "jsonref": "1.1.0",
+      "jsonschema": "4.26.0",
+      "jsonschema-specifications": "2025.9.1",
+      "latex2mathml": "3.81.1",
+      "lxml": "6.1.3",
+      "markdown-it-py": "4.0.0",
+      "marko": "2.2.4",
+      "MarkupSafe": "3.0.3",
+      "mdurl": "0.1.2",
+      "mpire": "2.10.2",
+      "mpmath": "1.3.0",
+      "multiprocess": "0.70.19",
+      "narwhals": "2.18.1",
+      "networkx": "3.6.1",
+      "numpy": "2.4.4",
+      "omegaconf": "2.3.1",
+      "openai": "2.29.0",
+      "opencv-python": "5.0.0.93",
+      "openpyxl": "3.1.5",
+      "orjson": "3.11.8",
+      "packaging": "25.0",
+      "pandas": "2.3.3",
+      "pillow": "12.1.1",
+      "pip": "24.0",
+      "pluggy": "1.6.0",
+      "polyfactory": "3.3.0",
+      "portalocker": "3.2.0",
+      "protobuf": "6.33.6",
+      "psutil": "7.2.2",
+      "psycopg2-binary": "2.9.11",
+      "pyarrow": "21.0.0",
+      "pyclipper": "1.4.0",
+      "pydantic": "2.12.5",
+      "pydantic_core": "2.41.5",
+      "pydantic-settings": "2.15.0",
+      "pydeck": "0.9.1",
+      "pydub": "0.25.1",
+      "Pygments": "2.20.0",
+      "pylatexenc": "2.11",
+      "pypdf": "6.11.0",
+      "pypdfium2": "5.13.0",
+      "pytest": "8.4.2",
+      "python-dateutil": "2.9.0.post0",
+      "python-docx": "1.2.0",
+      "python-dotenv": "1.2.2",
+      "python-multipart": "0.0.27",
+      "python-pptx": "1.0.2",
+      "pytz": "2026.1.post1",
+      "pywin32": "311",
+      "PyYAML": "6.0.3",
+      "qdrant-client": "1.20.0",
+      "RapidFuzz": "3.14.6",
+      "rapidocr": "3.3.1",
+      "referencing": "0.37.0",
+      "regex": "2026.9.10",
+      "reportlab": "4.4.3",
+      "requests": "2.34.2",
+      "rich": "15.0.0",
+      "rpds-py": "0.30.0",
+      "rtree": "1.4.1",
+      "safehttpx": "0.1.7",
+      "safetensors": "0.8.0",
+      "scipy": "1.17.1",
+      "semantic-version": "2.10.0",
+      "semchunk": "3.2.5",
+      "setuptools": "84.0.0",
+      "shapely": "2.1.2",
+      "shellingham": "1.5.4",
+      "six": "1.17.0",
+      "smmap": "5.0.3",
+      "sniffio": "1.3.1",
+      "soupsieve": "2.10",
+      "starlette": "1.0.0",
+      "streamlit": "1.51.0",
+      "sympy": "1.14.0",
+      "tabulate": "0.10.0",
+      "tenacity": "9.1.4",
+      "tokenizers": "0.22.2",
+      "toml": "0.10.2",
+      "tomlkit": "0.14.0",
+      "torch": "2.14.0",
+      "torchvision": "0.29.0",
+      "tornado": "6.5.5",
+      "tqdm": "4.67.3",
+      "transformers": "4.57.6",
+      "tree-sitter": "0.26.0",
+      "tree-sitter-c": "0.24.2",
+      "tree-sitter-javascript": "0.25.0",
+      "tree-sitter-python": "0.25.0",
+      "tree-sitter-typescript": "0.23.2",
+      "typer": "0.21.2",
+      "typing_extensions": "4.15.0",
+      "typing-inspection": "0.4.2",
+      "tzdata": "2025.3",
+      "urllib3": "2.6.3",
+      "uvicorn": "0.46.0",
+      "watchdog": "6.0.0",
+      "xlsxwriter": "3.2.9"
+    },
+    "postgresql_test_server": {
+      "version": "18.3",
+      "platform": "x86_64-windows; msvc-19.44.35223; 64-bit",
+      "evidence": ".cache/stabilization_2026-11-14/release_run/inventory_matching_pg0/postgres.log",
+      "evidence_type": "VERIFIED_FROM_LOG"
+    },
+    "os_exact_edition": "NOT_AVAILABLE",
+    "cpu": "NOT_AVAILABLE",
+    "ram": "NOT_AVAILABLE",
+    "ocr": "RapidOCR 3.3.1 through Docling automatic OCR selection",
+    "ocr_backend_actual_run": "NOT_AVAILABLE",
+    "document_llm_configured_default": "gpt-6-luna",
+    "document_llm_live_used_in_final_suite": false,
+    "actual_pypdf": "6.11.0",
+    "requirements_pypdf": "6.10.2",
+    "postgres_log_first_line": "2026-11-14 22:43:52.016 CET [21912] LOG:  starting PostgreSQL 18.3 on x86_64-windows, compiled by msvc-19.44.35223, 64-bit"
+  },
+  "final_run": {
+    "source": "evaluation/stabilization_2026-11-14/test_results.xml",
+    "sha256": "327471ca77a07b4fa18d01c52e08599067f44eb703d649b93cc1ea8e9f70f934",
+    "timestamp": "2026-11-14T22:43:05.194567+01:00",
+    "tests": 515,
+    "passed": 515,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 272.363,
+    "warnings": 14,
+    "console_seconds": 272.37,
+    "console_evidence": ".cache/stabilization_2026-11-14/release_run.log",
+    "recorded_command": "python -X utf8 -B -m pytest -q -p no:cacheprovider --run-docling-pdf --run-matching-postgres --junitxml=.../release_run.xml",
+    "evidence_type": "VERIFIED_FROM_LOG",
+    "warning_details": [
+      {
+        "category": "DeprecationWarning",
+        "count": 7,
+        "location": "docling/pipeline/standard_pdf_pipeline.py:478",
+        "field": "generate_table_images",
+        "message": "This field is deprecated. Use generate_page_images=True and call TableItem.get_image() to extract table images from page images."
+      },
+      {
+        "category": "DeprecationWarning",
+        "count": 7,
+        "location": "docling/models/stages/ocr/rapid_ocr_model.py:211",
+        "field": "rec_font_path",
+        "message": "deprecated"
+      }
+    ],
+    "warning_nodeids": [
+      "tests/test_detailed_single_asset.py::test_existing_d01_d02_actual_documents[pdf-D01]\r",
+      "tests/test_detailed_single_asset.py::test_existing_d01_d02_actual_documents[pdf-D02]\r",
+      "tests/test_docling_pdf_smoke.py::test_real_pdf\r",
+      "tests/test_inventory_clean_integration.py::test_generated_document_real_docling_readability[pdf-0]\r",
+      "tests/test_inventory_clean_integration.py::test_generated_document_real_docling_readability[pdf-1]\r",
+      "tests/test_stabilization_pdf.py::test_original_t02_local_pdf_with_stubbed_extraction\r",
+      "tests/test_stabilization_pdf.py::test_real_image_only_pdf_local_ocr\r"
+    ],
+    "console_footer": "515 passed, 14 warnings in 272.37s (0:04:32)",
+    "console_sha256": "19d5333dd4e995eda91435b711b5e354e5908d5f931a39bf0e31780ce266c64c",
+    "xml_identical_to_release_xml": true
+  },
+  "baseline_run": {
+    "source": ".cache/stabilization_2026-11-14/baseline.xml",
+    "sha256": "8cf4ec479a6ef38fb1dc54e2d232e293c5ba53bf4a68c20c850ebd33805579e4",
+    "timestamp": "2026-11-14T22:06:31.755082+01:00",
+    "tests": 428,
+    "passed": 344,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 84,
+    "seconds": 41.523,
+    "command": "NOT_AVAILABLE",
+    "evidence_type": "VERIFIED_FROM_LOG"
+  },
+  "comparison": {
+    "common_nodes": 424,
+    "added_nodeids": [
+      "tests/test_detailed_single_asset.py::test_asset_tables_keep_multiple_asset_protection[| Eszk\\xf6z | Lelt\\xe1ri sz\\xe1m | Helysz\\xedn |\\n|---|---|---|\\n| Dell | L-1 | LIB |\\n| Dell | L-1 | NIK |-False]",
+      "tests/test_document_processing.py::test_duplicate_across_pages_preserves_each_occurrence",
+      "tests/test_document_stabilization.py::test_bad_numbers_are_not_repaired[1 db extra]",
+      "tests/test_document_stabilization.py::test_bad_numbers_are_not_repaired[1,234]",
+      "tests/test_document_stabilization.py::test_bad_numbers_are_not_repaired[1.234]",
+      "tests/test_document_stabilization.py::test_bad_numbers_are_not_repaired[1.5 db]",
+      "tests/test_document_stabilization.py::test_bad_numbers_are_not_repaired[1e3]",
+      "tests/test_document_stabilization.py::test_bad_numbers_are_not_repaired[57 50 00 Ft]",
+      "tests/test_document_stabilization.py::test_bad_numbers_are_not_repaired[575  000 HUF]",
+      "tests/test_document_stabilization.py::test_bad_numbers_are_not_repaired[575\\t000 Ft]",
+      "tests/test_document_stabilization.py::test_bad_numbers_are_not_repaired[5O0 Ft]",
+      "tests/test_document_stabilization.py::test_bad_numbers_are_not_repaired[NaN]",
+      "tests/test_document_stabilization.py::test_csv_contains_occurrences_groups_and_deduplicated_differences",
+      "tests/test_document_stabilization.py::test_dates[2024-09-22]",
+      "tests/test_document_stabilization.py::test_dates[2024. 09. 22.]",
+      "tests/test_document_stabilization.py::test_dates[2024.09.22.]",
+      "tests/test_document_stabilization.py::test_explicit_aliases[Alt\\xe9telk\\xf3d-sub_code]",
+      "tests/test_document_stabilization.py::test_explicit_aliases[Beker\\xfcl\\xe9si \\xe9rt\\xe9k-purchase_value]",
+      "tests/test_document_stabilization.py::test_explicit_aliases[Elsz\\xe1molt \\xe9rt\\xe9kcs\\xf6kken\\xe9s-depreciation]",
+      "tests/test_document_stabilization.py::test_explicit_aliases[Eszk\\xf6z neve-name]",
+      "tests/test_document_stabilization.py::test_explicit_aliases[Helyazonos\\xedt\\xf3-location]",
+      "tests/test_document_stabilization.py::test_explicit_aliases[Nett\\xf3 k\\xf6nyv szerinti \\xe9rt\\xe9k-current_value]",
+      "tests/test_document_stabilization.py::test_explicit_aliases[Nyilv\\xe1ntartott hely-location]",
+      "tests/test_document_stabilization.py::test_explicit_aliases[T\\xe9telk\\xf3d-item_code]",
+      "tests/test_document_stabilization.py::test_explicit_aliases[inventory id-inventory_number]",
+      "tests/test_document_stabilization.py::test_high_confidence_ocr_difference_still_needs_image_verification",
+      "tests/test_document_stabilization.py::test_invalid_occurrence_does_not_poison_other_occurrences",
+      "tests/test_document_stabilization.py::test_location_label_is_removed_only_for_explicit_code_suffix",
+      "tests/test_document_stabilization.py::test_money_unicode_spaces_signs_and_units[--Ft- ]",
+      "tests/test_document_stabilization.py::test_money_unicode_spaces_signs_and_units[--Ft-\\u2009]",
+      "tests/test_document_stabilization.py::test_money_unicode_spaces_signs_and_units[--Ft-\\u202f]",
+      "tests/test_document_stabilization.py::test_money_unicode_spaces_signs_and_units[--Ft-\\xa0]",
+      "tests/test_document_stabilization.py::test_money_unicode_spaces_signs_and_units[--HUF- ]",
+      "tests/test_document_stabilization.py::test_money_unicode_spaces_signs_and_units[--HUF-\\u2009]",
+      "tests/test_document_stabilization.py::test_money_unicode_spaces_signs_and_units[--HUF-\\u202f]",
+      "tests/test_document_stabilization.py::test_money_unicode_spaces_signs_and_units[--HUF-\\xa0]",
+      "tests/test_document_stabilization.py::test_money_unicode_spaces_signs_and_units[-Ft- ]",
+      "tests/test_document_stabilization.py::test_money_unicode_spaces_signs_and_units[-Ft-\\u2009]",
+      "tests/test_document_stabilization.py::test_money_unicode_spaces_signs_and_units[-Ft-\\u202f]",
+      "tests/test_document_stabilization.py::test_money_unicode_spaces_signs_and_units[-Ft-\\xa0]",
+      "tests/test_document_stabilization.py::test_money_unicode_spaces_signs_and_units[-HUF- ]",
+      "tests/test_document_stabilization.py::test_money_unicode_spaces_signs_and_units[-HUF-\\u2009]",
+      "tests/test_document_stabilization.py::test_money_unicode_spaces_signs_and_units[-HUF-\\u202f]",
+      "tests/test_document_stabilization.py::test_money_unicode_spaces_signs_and_units[-HUF-\\xa0]",
+      "tests/test_document_stabilization.py::test_money_unicode_spaces_signs_and_units[\\u2212-Ft- ]",
+      "tests/test_document_stabilization.py::test_money_unicode_spaces_signs_and_units[\\u2212-Ft-\\u2009]",
+      "tests/test_document_stabilization.py::test_money_unicode_spaces_signs_and_units[\\u2212-Ft-\\u202f]",
+      "tests/test_document_stabilization.py::test_money_unicode_spaces_signs_and_units[\\u2212-Ft-\\xa0]",
+      "tests/test_document_stabilization.py::test_money_unicode_spaces_signs_and_units[\\u2212-HUF- ]",
+      "tests/test_document_stabilization.py::test_money_unicode_spaces_signs_and_units[\\u2212-HUF-\\u2009]",
+      "tests/test_document_stabilization.py::test_money_unicode_spaces_signs_and_units[\\u2212-HUF-\\u202f]",
+      "tests/test_document_stabilization.py::test_money_unicode_spaces_signs_and_units[\\u2212-HUF-\\xa0]",
+      "tests/test_document_stabilization.py::test_quantities[0 db-0]",
+      "tests/test_document_stabilization.py::test_quantities[0-0]",
+      "tests/test_document_stabilization.py::test_quantities[1 darab-1]",
+      "tests/test_document_stabilization.py::test_quantities[1 db-1]",
+      "tests/test_document_stabilization.py::test_quantities[1-1]",
+      "tests/test_document_stabilization.py::test_quantities[1\\xa0db-1]",
+      "tests/test_document_stabilization.py::test_quantities[1db-1]",
+      "tests/test_document_stabilization.py::test_ranking_retains_relevance_for_conflicting_inventory_candidates",
+      "tests/test_document_stabilization.py::test_same_model_separate_inventory_ids_never_merge[False]",
+      "tests/test_document_stabilization.py::test_same_model_separate_inventory_ids_never_merge[True]",
+      "tests/test_document_stabilization.py::test_short_source_values_never_match_inside_other_numbers",
+      "tests/test_document_stabilization.py::test_streamlit_internal_conflict_and_multiasset_results",
+      "tests/test_document_stabilization.py::test_thousands_of_records_cannot_hide_conflicting_primary_hit",
+      "tests/test_document_stabilization.py::test_unassigned_field_stays_visible_and_blocks_acceptance",
+      "tests/test_document_stabilization.py::test_uncertain_ocr_never_produces_proven_difference_or_update",
+      "tests/test_document_stabilization.py::test_user_stabilization_contract[T01]",
+      "tests/test_document_stabilization.py::test_user_stabilization_contract[T02]",
+      "tests/test_document_stabilization.py::test_user_stabilization_contract[T03]",
+      "tests/test_document_stabilization.py::test_user_stabilization_contract[T04]",
+      "tests/test_document_stabilization.py::test_user_stabilization_contract[T05]",
+      "tests/test_document_stabilization.py::test_user_stabilization_contract[T06]",
+      "tests/test_document_stabilization.py::test_user_stabilization_contract[T07]",
+      "tests/test_document_stabilization.py::test_user_stabilization_contract[T08]",
+      "tests/test_document_stabilization.py::test_user_stabilization_contract[T09]",
+      "tests/test_document_stabilization.py::test_user_stabilization_contract[T10]",
+      "tests/test_document_stabilization.py::test_user_stabilization_contract[T11]",
+      "tests/test_document_stabilization.py::test_user_stabilization_contract[T12]",
+      "tests/test_document_stabilization.py::test_user_stabilization_contract[T13]",
+      "tests/test_document_stabilization.py::test_user_stabilization_contract[T14]",
+      "tests/test_document_stabilization.py::test_user_stabilization_contract[T15]",
+      "tests/test_document_stabilization.py::test_zero_unknown_missing_and_unparseable_are_distinct",
+      "tests/test_financial_normalization.py::test_financial_precision_sign_and_valid_formats[326000 HUF-integer-326000]",
+      "tests/test_inventory_identity.py::test_T10_conflicting_identifiers_preserve_primary_identity_and_block_acceptance",
+      "tests/test_stabilization_pdf.py::test_grounding_ignores_llm_coordinates_and_uses_actual_ocr_score",
+      "tests/test_stabilization_pdf.py::test_missing_ocr_confidence_is_not_invented",
+      "tests/test_stabilization_pdf.py::test_original_t02_local_pdf_with_stubbed_extraction",
+      "tests/test_stabilization_pdf.py::test_real_image_only_pdf_local_ocr",
+      "tests/test_stabilization_postgres.py::test_live_primary_conflict_is_independent_of_candidate_limit",
+      "tests/test_stabilization_postgres.py::test_live_secondary_query_ranks_support_before_limit"
+    ],
+    "removed_nodeids": [
+      "tests/test_detailed_single_asset.py::test_asset_tables_keep_multiple_asset_protection[| Eszk\\xf6z | Lelt\\xe1ri sz\\xe1m | Helysz\\xedn |\\n|---|---|---|\\n| Dell | L-1 | LIB |\\n| Dell | L-1 | NIK |-True]",
+      "tests/test_document_processing.py::test_duplicate_across_pages_keeps_first_page",
+      "tests/test_financial_normalization.py::test_invalid_or_ambiguous_money_stays_invalid[326000 HUF]",
+      "tests/test_inventory_identity.py::test_T10_conflicting_identifiers_keep_both_candidates_and_block_exact"
+    ],
+    "transitions": [
+      {
+        "baseline": "PASS",
+        "final": "PASS",
+        "count": 340
+      },
+      {
+        "baseline": "SKIPPED",
+        "final": "PASS",
+        "count": 84
+      }
+    ],
+    "modified_existing_test_sources_vs_baseline_snapshot": [
+      "tests/test_detailed_single_asset.py",
+      "tests/test_document_processing.py",
+      "tests/test_financial_normalization.py",
+      "tests/test_inventory_clean_integration.py",
+      "tests/test_inventory_identity.py",
+      "tests/test_inventory_scalability.py",
+      "tests/test_matching_postgres.py",
+      "tests/test_record_repository.py"
+    ],
+    "new_test_sources_vs_baseline_snapshot": [
+      "tests/test_document_stabilization.py",
+      "tests/test_stabilization_pdf.py",
+      "tests/test_stabilization_postgres.py"
+    ],
+    "limitation": "Azonos node ID nem bizonyít változatlan assertiont; a régi snapshot hash-eket, nem teljes régi fájltartalmat tárol."
+  },
+  "inventory": {
+    "test_named_files": 33,
+    "pytest_files": 27,
+    "test_function_definitions": 222,
+    "final_nodes": 515,
+    "baseline_only_nodes": 4,
+    "manual_helper_files": 6,
+    "csv_rows": 525,
+    "files": {
+      "tests/test_candidate_search.py": {
+        "functions": 6,
+        "nodes": 6,
+        "baseline_nodes": 6,
+        "categories": "unit;regresszió",
+        "purpose": "Kandidánsok sorrendje, limit, ismétlődések és relevancia",
+        "services": "Fixture-adatok; nincs külső szolgáltatás",
+        "sha256": "e24536387fb7a568672d4ec1d92c6dd6016cbd701ed7ece80d4b9d961ccf17ac"
+      },
+      "tests/test_chunker.py": {
+        "functions": 0,
+        "nodes": 0,
+        "baseline_nodes": 0,
+        "categories": "manuális segéd",
+        "purpose": "Eszközleírások darabolásának kiírása",
+        "services": "Helyi; nincs pytest tesztfüggvény",
+        "sha256": "5d787804740f6e1b15b63e8202b1f73d63a46cfd6670d45d9aaf8a87d34bc999"
+      },
+      "tests/test_detailed_single_asset.py": {
+        "functions": 7,
+        "nodes": 26,
+        "baseline_nodes": 26,
+        "categories": "integráció;regresszió",
+        "purpose": "Ötoldalas D01, számítás vs. nyilvántartott érték, magyar pénzösszegek, eszköztáblák, D01/D02",
+        "services": "Mentett parserkimenet/Docling-objektum és valódi PDF/DOCX; LLM stub, fixture repository",
+        "sha256": "916ab40a2008a8f91f9f7b1481083f6219619b30913529684f55ba389a1accf6"
+      },
+      "tests/test_docling_pdf_smoke.py": {
+        "functions": 1,
+        "nodes": 1,
+        "baseline_nodes": 1,
+        "categories": "integráció",
+        "purpose": "Valódi PDF helyi Docling-feldolgozása",
+        "services": "Valódi Docling/modellek; nincs élő LLM vagy DB",
+        "sha256": "b87d21ec061de325d3fd791cf7a6323907af822f8257050b2a6d5c0717bcba0e"
+      },
+      "tests/test_document_ingestion.py": {
+        "functions": 2,
+        "nodes": 2,
+        "baseline_nodes": 2,
+        "categories": "unit",
+        "purpose": "TXT-olvasás, chunkolás és forrásmetaadat",
+        "services": "Helyi szöveg; nincs külső szolgáltatás",
+        "sha256": "8b362ca34f7843115ed88dc0d0777fb3e697839ddef97456ab959befdeb38568"
+      },
+      "tests/test_document_processing.py": {
+        "functions": 22,
+        "nodes": 41,
+        "baseline_nodes": 41,
+        "categories": "unit;integráció;UI;regresszió",
+        "purpose": "JSON-szerződés/javítás, extraction, mapping, normalizálás, parseradapter, DOCX, Streamlit",
+        "services": "LLM/converter stubok; egy valódi DOCX; AppTest; nincs élő API",
+        "sha256": "e9a05c1b9d2ccdc09e5e4099bc9d4944f47603bc8633408fcff88cf897114b6e"
+      },
+      "tests/test_document_regression.py": {
+        "functions": 2,
+        "nodes": 4,
+        "baseline_nodes": 4,
+        "categories": "integráció;SQL/RAG/HYBRID",
+        "purpose": "Meglévő három kérdésútvonal és RAG-feltöltés adatfolyama",
+        "services": "Routing/SQL/LLM/embedding és init_collection/upsert mock; nincs élő szolgáltatás",
+        "sha256": "66d817963e047416ce8f5e41af33183ac00dff92756e80009403f9acdc5b4e91"
+      },
+      "tests/test_document_stabilization.py": {
+        "functions": 18,
+        "nodes": 81,
+        "baseline_nodes": 0,
+        "categories": "unit;regresszió;UI;biztonság",
+        "purpose": "T01–T15 szerződések, előfordulások, export, OCR-bizonytalanság, aliasok, csoportok",
+        "services": "Előre megadott mezők/fixture repository; AppTest; nincs PDF-olvasás vagy élő LLM",
+        "sha256": "e179a072ab8d1465fe665e1a751fa9678f352ae8be3b288ef11f2c3ff30f2f6c"
+      },
+      "tests/test_financial_normalization.py": {
+        "functions": 5,
+        "nodes": 69,
+        "baseline_nodes": 69,
+        "categories": "unit;regresszió",
+        "purpose": "Ft/HUF, Unicode szóköz, csoportosítás, előjel, kétértelmű és hibás számok",
+        "services": "Helyi normalizálás; nincs külső szolgáltatás",
+        "sha256": "08abb2b8fc960c9768d7d2b47b77010baaaef268e10d4c01bbd4b0d112e3eb03"
+      },
+      "tests/test_guardrails.py": {
+        "functions": 2,
+        "nodes": 2,
+        "baseline_nodes": 2,
+        "categories": "unit;biztonság",
+        "purpose": "SQL LIMIT hozzáadása és meglévő korlát megőrzése",
+        "services": "Helyi SQL-szöveg; nincs DB",
+        "sha256": "8129e3e33c5a189421851377198a62b81ced9a4ae763f162b284205dd98dbd16"
+      },
+      "tests/test_ingestion.py": {
+        "functions": 0,
+        "nodes": 0,
+        "baseline_nodes": 0,
+        "categories": "manuális segéd",
+        "purpose": "ingest_devices kézi meghívása",
+        "services": "Élő embedding és Qdrant-írás lehetséges; nincs pytest tesztfüggvény",
+        "sha256": "5b71e1d15c70089a5f6a878743e3fc0622f888612151254db3175fdb7d203687"
+      },
+      "tests/test_injection_cases.py": {
+        "functions": 2,
+        "nodes": 2,
+        "baseline_nodes": 2,
+        "categories": "unit;biztonság",
+        "purpose": "Tiltott utasításminta és normál kérdés felismerése",
+        "services": "Helyi szövegellenőrzés; nincs LLM",
+        "sha256": "e8010a6763f5b4c1d18eb739e59b307d0459c1895d675f31cc1fa662e01db843"
+      },
+      "tests/test_inventory_clean_integration.py": {
+        "functions": 11,
+        "nodes": 63,
+        "baseline_nodes": 63,
+        "categories": "integráció;UI;SQL/RAG/HYBRID;biztonság",
+        "purpose": "Clean betöltés/rollback/constraint, 16 eset, 32 dokumentum olvasása, D01/D02 feldolgozás, reader role",
+        "services": "Saját ideiglenes valódi PostgreSQL; valódi Docling; LLM/embedding stub; helyi Qdrant; AppTest",
+        "sha256": "672764bb281ae4cb698c8dedcc951697e60de4154684dc201625cc2d8573486c"
+      },
+      "tests/test_inventory_data_generator.py": {
+        "functions": 11,
+        "nodes": 35,
+        "baseline_nodes": 35,
+        "categories": "unit;integráció",
+        "purpose": "Seed, eloszlás, korrupció, CSV/JSON/manifest, PDF/DOCX generátor, referencia",
+        "services": "Helyi generálás és fixture repository; nincs külső szolgáltatás",
+        "sha256": "9bca3ca7f360f5502d90d6784af5423a4dd5856591d07f24cfffebddab119a80"
+      },
+      "tests/test_inventory_identity.py": {
+        "functions": 19,
+        "nodes": 27,
+        "baseline_nodes": 27,
+        "categories": "unit;regresszió;biztonság",
+        "purpose": "Leltári elsődleges azonosítás, kulcsütközés, duplikátum, részleges keresés, karakterhűség",
+        "services": "Fixture repository; nincs élő PostgreSQL vagy LLM",
+        "sha256": "a6bac56bf2d985c09cfee88c0e9b2933f5ec05e26b4ada15c2055814a5056372"
+      },
+      "tests/test_inventory_scalability.py": {
+        "functions": 1,
+        "nodes": 1,
+        "baseline_nodes": 1,
+        "categories": "integráció;teljesítmény",
+        "purpose": "10000 sor; két párhuzamos betöltő; exact keresés",
+        "services": "Saját ideiglenes valódi PostgreSQL; nincs LLM",
+        "sha256": "e4189dc6f060e8f1fbad5e343a8a2f0fab1dc3daa5dc9a9bdb045c90b22ca580"
+      },
+      "tests/test_inventory_seed_loader.py": {
+        "functions": 4,
+        "nodes": 10,
+        "baseline_nodes": 10,
+        "categories": "unit;biztonság",
+        "purpose": "Céladatbázis/alkalmazás-jóváhagyás, környezeti ütközés, titokmentes hiba",
+        "services": "Kapcsolat/CLI helyettesítések; nincs termelési DB",
+        "sha256": "e2426df995c382f255da89b054a9ebeda96d7c58f00e1e6a53346aef10083999"
+      },
+      "tests/test_llm_service.py": {
+        "functions": 4,
+        "nodes": 14,
+        "baseline_nodes": 14,
+        "categories": "unit;biztonság",
+        "purpose": "API-paraméterek, modellmegőrzés, 401/egyéb hibatípusok és titokvédelem",
+        "services": "Mock OpenAI; nincs valódi API-hívás",
+        "sha256": "a457068464475d99b5a6d7c71f9c525fc683da456e0bd8427cdbd92c3d0385db"
+      },
+      "tests/test_matching_evaluation.py": {
+        "functions": 2,
+        "nodes": 2,
+        "baseline_nodes": 2,
+        "categories": "integráció;kiértékelés",
+        "purpose": "74 fixture-eset, diszjunkt részek, két stratégia, JSON/CSV kiírás",
+        "services": "Fixture SQL-olvasások; valódi matching; nincs élő API/PG",
+        "sha256": "69b823dd4af12e93873ba9893faaf9ed8eb8e9f8c3effe8fa652585131aa9f80"
+      },
+      "tests/test_matching_evaluation_metrics.py": {
+        "functions": 10,
+        "nodes": 10,
+        "baseline_nodes": 10,
+        "categories": "unit;kiértékelés",
+        "purpose": "TP/FP/FN, abstention, P@k/R@k, eltérésazonosság, p95, üres metrika",
+        "services": "Kézzel megadott Observation; nincs külső szolgáltatás",
+        "sha256": "23bed6b87a2867d7b08ee70c79af9be88db33245feb8f99543248c7b95fa8ef8"
+      },
+      "tests/test_matching_postgres.py": {
+        "functions": 16,
+        "nodes": 17,
+        "baseline_nodes": 17,
+        "categories": "integráció;UI;biztonság;teljesítmény",
+        "purpose": "Read-only, paraméterezés, kulcsok, timeout, migrációk, DOCX→PG→UI, 4000 soros benchmark",
+        "services": "Saját ideiglenes PostgreSQL; valódi DOCX; LLM stub; AppTest",
+        "sha256": "8d0efe6a31c97c9becf575a863ea27d7155da09c3163570d6ffabc08d9f19315"
+      },
+      "tests/test_model_manuals.py": {
+        "functions": 12,
+        "nodes": 20,
+        "baseline_nodes": 20,
+        "categories": "unit;integráció;SQL/RAG/HYBRID;biztonság",
+        "purpose": "Pontos modellpár, provenance, hiány/hibás pár, idempotencia, 40 régi pont megőrzése",
+        "services": "Memóriabeli Qdrant, rögzített vektor és LLM stub; opcionális helyi gyártói PDF-ek",
+        "sha256": "0464242ce43944fa71cb5e6c36acc0603ae8d68788ff6c18ab0be83883c00a7a"
+      },
+      "tests/test_parser.py": {
+        "functions": 0,
+        "nodes": 0,
+        "baseline_nodes": 0,
+        "categories": "manuális segéd",
+        "purpose": "devices.txt kézi parserpróba",
+        "services": "Helyi; nincs pytest tesztfüggvény",
+        "sha256": "7455239e947d11c5d52f0d0e084bc077592df2ffebf163e81d113cd296a22cab"
+      },
+      "tests/test_rag.py": {
+        "functions": 0,
+        "nodes": 0,
+        "baseline_nodes": 0,
+        "categories": "manuális segéd",
+        "purpose": "RAG kézi kérdéspróba",
+        "services": "Élő embedding/LLM/Qdrant lehetséges; nincs pytest tesztfüggvény",
+        "sha256": "436b74c902d9320f1d1b51a69ebf89e0f78be98260f858b4bc500244c946843f"
+      },
+      "tests/test_reconciliation_domain.py": {
+        "functions": 29,
+        "nodes": 38,
+        "baseline_nodes": 38,
+        "categories": "unit;regresszió;biztonság",
+        "purpose": "Pontozás/vétó, eltérés/javaslat, hiány/NULL, bizonyíték, részleges keresés, változatlanság",
+        "services": "Fixture repository; nincs élő API vagy DB",
+        "sha256": "516003d45999f93774303f23420ace3ddb2fc834fb5545c7038d06f35f73cd70"
+      },
+      "tests/test_reconciliation_ui.py": {
+        "functions": 11,
+        "nodes": 18,
+        "baseline_nodes": 18,
+        "categories": "UI;regresszió",
+        "purpose": "Gomb/session/cache, státuszok, hibából újrapróbálás, feltöltés invalidálása, javaslatok",
+        "services": "Streamlit AppTest; feldolgozás/egyeztetés helyettesítve; nincs böngészős kézi futás",
+        "sha256": "7f0735513be25f0fc435b08f67f00537a5e631689e840a12116384b5e92679e0"
+      },
+      "tests/test_record_repository.py": {
+        "functions": 14,
+        "nodes": 14,
+        "baseline_nodes": 14,
+        "categories": "unit;biztonság",
+        "purpose": "Tranzakció, SQL-kötés, séma/korlát/timeout, erőforrászárás, biztonságos hiba",
+        "services": "Fake cursor/connection; nincs valódi PostgreSQL",
+        "sha256": "0f6162ce1103a702e4e356ffba6def11748ea896db6dcdffc4b8a3d00d8910a0"
+      },
+      "tests/test_retriever.py": {
+        "functions": 0,
+        "nodes": 0,
+        "baseline_nodes": 0,
+        "categories": "manuális segéd",
+        "purpose": "Szemantikus keresés kézi próbája",
+        "services": "Élő embedding/Qdrant lehetséges; nincs pytest tesztfüggvény",
+        "sha256": "eaf57f5bb3dd066f5348c07eb299914939d10539be45902ad2042026081062f3"
+      },
+      "tests/test_router.py": {
+        "functions": 0,
+        "nodes": 0,
+        "baseline_nodes": 0,
+        "categories": "manuális segéd",
+        "purpose": "SQL/RAG/HYBRID kérdésrouting kézi próbája",
+        "services": "Élő LLM lehetséges; nincs pytest tesztfüggvény",
+        "sha256": "9eaa45fa203357be8a0d542f0a856300afea9b68930cde234408db5a3ac9b23c"
+      },
+      "tests/test_sql_validator.py": {
+        "functions": 4,
+        "nodes": 4,
+        "baseline_nodes": 4,
+        "categories": "unit;biztonság",
+        "purpose": "SELECT elfogadás; DELETE, DROP és komment elutasítás",
+        "services": "Helyi SQL-szűrő; nincs DB",
+        "sha256": "2cf862712b29c2d7514974e1b67ca680e211686bbb134c2f8bee61b7e03ed05b"
+      },
+      "tests/test_stabilization_pdf.py": {
+        "functions": 4,
+        "nodes": 4,
+        "baseline_nodes": 0,
+        "categories": "integráció;regresszió;biztonság",
+        "purpose": "Natív OCR-provenance, valódi ötlapos T02, önálló képalapú OCR-próba",
+        "services": "2 adapterteszt + 2 valódi Docling PDF/OCR; LLM stub, fixture SQL",
+        "sha256": "2e43235afdf5f4754d1d4c85328c37efc7cf3149a8ec648de20f2649e201dfa8"
+      },
+      "tests/test_stabilization_postgres.py": {
+        "functions": 2,
+        "nodes": 2,
+        "baseline_nodes": 0,
+        "categories": "integráció;regresszió",
+        "purpose": "Elsődleges konfliktus limitfüggetlensége, másodlagos találatok rangsorolása",
+        "services": "Saját ideiglenes valódi PostgreSQL",
+        "sha256": "14c8ecea543a4c53679f1e4c42c4223cbaa990a6a86cefec544e1ef66de160bf"
+      },
+      "tests/test_streamlit_environment.py": {
+        "functions": 1,
+        "nodes": 2,
+        "baseline_nodes": 2,
+        "categories": "integráció;regresszió",
+        "purpose": "Projekt .env betöltése a kliensmodulok inicializálása előtt",
+        "services": "Izolált subprocess és importstubok; nem élő kapcsolatpróba",
+        "sha256": "7e8566ea43256f3682e913989029215bcc8570825509120958896addca5ec55f"
+      }
+    }
+  },
+  "intermediate_runs": [
+    {
+      "source": ".cache/stabilization_2026-11-14/baseline.xml",
+      "sha256": "8cf4ec479a6ef38fb1dc54e2d232e293c5ba53bf4a68c20c850ebd33805579e4",
+      "timestamp": "2026-11-14T22:06:31.755082+01:00",
+      "tests": 428,
+      "passed": 344,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 84,
+      "seconds": 41.523
+    },
+    {
+      "source": ".cache/stabilization_2026-11-14/targeted.xml",
+      "sha256": "89d36af66d02a6265f89e861c6509cdc3712a392abd21907f2d8afa5030b49b8",
+      "timestamp": "2026-11-14T22:17:54.718775+01:00",
+      "tests": 302,
+      "passed": 299,
+      "failures": 1,
+      "errors": 0,
+      "skipped": 2,
+      "seconds": 20.636
+    },
+    {
+      "source": ".cache/stabilization_2026-11-14/regression.xml",
+      "sha256": "45cb4ae3923393926d6d81b4936c63ad1652c1933820358a338bbcdd999292d5",
+      "timestamp": "2026-11-14T22:19:20.410007+01:00",
+      "tests": 497,
+      "passed": 415,
+      "failures": 1,
+      "errors": 0,
+      "skipped": 81,
+      "seconds": 65.404
+    },
+    {
+      "source": ".cache/stabilization_2026-11-14/parser_checks.xml",
+      "sha256": "977ee43d5447c156b4e7e4fb736bddf01014565ae6950350bc57a2394f9e4a16",
+      "timestamp": "2026-11-14T22:21:30.678538+01:00",
+      "tests": 6,
+      "passed": 4,
+      "failures": 2,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 118.637
+    },
+    {
+      "source": ".cache/stabilization_2026-11-14/full_run.xml",
+      "sha256": "5c21de80dcce2cb6d70a615431d43e15faa6188a63b0298975511e22d515dded",
+      "timestamp": "2026-11-14T22:33:41.114090+01:00",
+      "tests": 501,
+      "passed": 420,
+      "failures": 1,
+      "errors": 80,
+      "skipped": 0,
+      "seconds": 184.636
+    },
+    {
+      "source": ".cache/stabilization_2026-11-14/verified_run.xml",
+      "sha256": "36d43fbed9451ebb338fecfbc403c7a73ba98b360ecb82cbb5e0911b556613df",
+      "timestamp": "2026-11-14T22:37:44.891897+01:00",
+      "tests": 514,
+      "passed": 514,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 285.995
+    },
+    {
+      "source": ".cache/stabilization_2026-11-14/release_run.xml",
+      "sha256": "327471ca77a07b4fa18d01c52e08599067f44eb703d649b93cc1ea8e9f70f934",
+      "timestamp": "2026-11-14T22:43:05.194567+01:00",
+      "tests": 515,
+      "passed": 515,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 272.363
+    }
+  ],
+  "t01_t15": {
+    "evidence_type": "VERIFIED_FROM_LOG",
+    "source": "evaluation/stabilization_2026-11-14/readonly_cases.json",
+    "scope": "Real read-only PostgreSQL with deterministic annotated fields, no live LLM",
+    "cases": [
+      {
+        "case": "T01",
+        "status": "EXACT_MATCH",
+        "counts": {
+          "occurrences": 11,
+          "normalized_occurrences": 11,
+          "equal_occurrences": 11,
+          "differing_occurrences": 0,
+          "unique_differing_fields": 0,
+          "invalid_occurrences": 0,
+          "missing_or_unknown_occurrences": 0,
+          "internal_conflict_fields": 0,
+          "uncertain_occurrences": 0,
+          "unassigned_occurrences": 0
+        },
+        "review_required": false,
+        "identified_inventory": "L-00021",
+        "actions": [
+          "ATTACH_DOCUMENT"
+        ]
+      },
+      {
+        "case": "T02",
+        "status": "EXACT_MATCH",
+        "counts": {
+          "occurrences": 24,
+          "normalized_occurrences": 24,
+          "equal_occurrences": 24,
+          "differing_occurrences": 0,
+          "unique_differing_fields": 0,
+          "invalid_occurrences": 0,
+          "missing_or_unknown_occurrences": 0,
+          "internal_conflict_fields": 0,
+          "uncertain_occurrences": 0,
+          "unassigned_occurrences": 0
+        },
+        "review_required": false,
+        "identified_inventory": "L-00022",
+        "actions": [
+          "ATTACH_DOCUMENT"
+        ]
+      },
+      {
+        "case": "T03",
+        "status": "EXACT_MATCH",
+        "counts": {
+          "occurrences": 13,
+          "normalized_occurrences": 13,
+          "equal_occurrences": 11,
+          "differing_occurrences": 2,
+          "unique_differing_fields": 1,
+          "invalid_occurrences": 0,
+          "missing_or_unknown_occurrences": 0,
+          "internal_conflict_fields": 0,
+          "uncertain_occurrences": 0,
+          "unassigned_occurrences": 0
+        },
+        "review_required": true,
+        "identified_inventory": "L-00023",
+        "actions": [
+          "ATTACH_DOCUMENT",
+          "UPDATE_CANDIDATE",
+          "MANUAL_REVIEW"
+        ]
+      },
+      {
+        "case": "T04",
+        "status": "EXACT_MATCH",
+        "counts": {
+          "occurrences": 11,
+          "normalized_occurrences": 11,
+          "equal_occurrences": 9,
+          "differing_occurrences": 2,
+          "unique_differing_fields": 2,
+          "invalid_occurrences": 0,
+          "missing_or_unknown_occurrences": 0,
+          "internal_conflict_fields": 0,
+          "uncertain_occurrences": 0,
+          "unassigned_occurrences": 0
+        },
+        "review_required": true,
+        "identified_inventory": "L-00024",
+        "actions": [
+          "ATTACH_DOCUMENT",
+          "UPDATE_CANDIDATE",
+          "MANUAL_REVIEW"
+        ]
+      },
+      {
+        "case": "T05",
+        "status": "SEARCH_INCOMPLETE",
+        "counts": {
+          "occurrences": 10,
+          "normalized_occurrences": 10,
+          "equal_occurrences": 0,
+          "differing_occurrences": 0,
+          "unique_differing_fields": 0,
+          "invalid_occurrences": 0,
+          "missing_or_unknown_occurrences": 0,
+          "internal_conflict_fields": 0,
+          "uncertain_occurrences": 0,
+          "unassigned_occurrences": 0
+        },
+        "review_required": true,
+        "identified_inventory": null,
+        "actions": [
+          "MANUAL_REVIEW"
+        ]
+      },
+      {
+        "case": "T06",
+        "status": "EXACT_MATCH",
+        "counts": {
+          "occurrences": 11,
+          "normalized_occurrences": 10,
+          "equal_occurrences": 10,
+          "differing_occurrences": 0,
+          "unique_differing_fields": 0,
+          "invalid_occurrences": 0,
+          "missing_or_unknown_occurrences": 1,
+          "internal_conflict_fields": 0,
+          "uncertain_occurrences": 0,
+          "unassigned_occurrences": 0
+        },
+        "review_required": true,
+        "identified_inventory": "L-00026",
+        "actions": [
+          "MANUAL_REVIEW"
+        ]
+      },
+      {
+        "case": "T07",
+        "status": "EXACT_MATCH",
+        "counts": {
+          "occurrences": 11,
+          "normalized_occurrences": 11,
+          "equal_occurrences": 10,
+          "differing_occurrences": 1,
+          "unique_differing_fields": 1,
+          "invalid_occurrences": 0,
+          "missing_or_unknown_occurrences": 0,
+          "internal_conflict_fields": 0,
+          "uncertain_occurrences": 0,
+          "unassigned_occurrences": 0
+        },
+        "review_required": true,
+        "identified_inventory": "L-00027",
+        "actions": [
+          "MANUAL_REVIEW"
+        ]
+      },
+      {
+        "case": "T08",
+        "status": "EXACT_MATCH",
+        "counts": {
+          "occurrences": 11,
+          "normalized_occurrences": 10,
+          "equal_occurrences": 10,
+          "differing_occurrences": 0,
+          "unique_differing_fields": 0,
+          "invalid_occurrences": 1,
+          "missing_or_unknown_occurrences": 0,
+          "internal_conflict_fields": 0,
+          "uncertain_occurrences": 0,
+          "unassigned_occurrences": 0
+        },
+        "review_required": true,
+        "identified_inventory": "L-00028",
+        "actions": [
+          "MANUAL_REVIEW"
+        ]
+      },
+      {
+        "case": "T09",
+        "status": "EXACT_MATCH",
+        "counts": {
+          "occurrences": 11,
+          "normalized_occurrences": 11,
+          "equal_occurrences": 11,
+          "differing_occurrences": 0,
+          "unique_differing_fields": 0,
+          "invalid_occurrences": 0,
+          "missing_or_unknown_occurrences": 0,
+          "internal_conflict_fields": 0,
+          "uncertain_occurrences": 0,
+          "unassigned_occurrences": 0
+        },
+        "review_required": false,
+        "identified_inventory": "L-00029",
+        "actions": [
+          "ATTACH_DOCUMENT"
+        ]
+      },
+      {
+        "case": "T10",
+        "status": "SEARCH_INCOMPLETE",
+        "counts": {
+          "occurrences": 11,
+          "normalized_occurrences": 11,
+          "equal_occurrences": 0,
+          "differing_occurrences": 0,
+          "unique_differing_fields": 0,
+          "invalid_occurrences": 0,
+          "missing_or_unknown_occurrences": 0,
+          "internal_conflict_fields": 0,
+          "uncertain_occurrences": 0,
+          "unassigned_occurrences": 0
+        },
+        "review_required": true,
+        "identified_inventory": null,
+        "actions": [
+          "MANUAL_REVIEW"
+        ]
+      },
+      {
+        "case": "T11",
+        "status": "CONFLICTING_DATA",
+        "counts": {
+          "occurrences": 11,
+          "normalized_occurrences": 11,
+          "equal_occurrences": 9,
+          "differing_occurrences": 2,
+          "unique_differing_fields": 2,
+          "invalid_occurrences": 0,
+          "missing_or_unknown_occurrences": 0,
+          "internal_conflict_fields": 0,
+          "uncertain_occurrences": 0,
+          "unassigned_occurrences": 0
+        },
+        "review_required": true,
+        "identified_inventory": "L-00031",
+        "actions": [
+          "MANUAL_REVIEW"
+        ]
+      },
+      {
+        "case": "T12",
+        "status": "SEARCH_INCOMPLETE",
+        "counts": {
+          "occurrences": 11,
+          "normalized_occurrences": 11,
+          "equal_occurrences": 0,
+          "differing_occurrences": 0,
+          "unique_differing_fields": 0,
+          "invalid_occurrences": 0,
+          "missing_or_unknown_occurrences": 0,
+          "internal_conflict_fields": 0,
+          "uncertain_occurrences": 0,
+          "unassigned_occurrences": 0
+        },
+        "review_required": true,
+        "identified_inventory": null,
+        "actions": [
+          "MANUAL_REVIEW"
+        ]
+      },
+      {
+        "case": "T13",
+        "status": "MULTIPLE_ASSETS",
+        "counts": {
+          "occurrences": 22,
+          "normalized_occurrences": 22,
+          "equal_occurrences": 22,
+          "differing_occurrences": 0,
+          "unique_differing_fields": 0,
+          "invalid_occurrences": 0,
+          "missing_or_unknown_occurrences": 0,
+          "internal_conflict_fields": 0,
+          "uncertain_occurrences": 0,
+          "unassigned_occurrences": 0
+        },
+        "review_required": false,
+        "identified_inventory": null,
+        "actions": [
+          "ATTACH_DOCUMENT",
+          "ATTACH_DOCUMENT"
+        ]
+      },
+      {
+        "case": "T14",
+        "status": "CONFLICTING_DATA",
+        "counts": {
+          "occurrences": 13,
+          "normalized_occurrences": 13,
+          "equal_occurrences": 11,
+          "differing_occurrences": 0,
+          "unique_differing_fields": 0,
+          "invalid_occurrences": 0,
+          "missing_or_unknown_occurrences": 0,
+          "internal_conflict_fields": 1,
+          "uncertain_occurrences": 0,
+          "unassigned_occurrences": 0
+        },
+        "review_required": true,
+        "identified_inventory": "L-00035",
+        "actions": [
+          "MANUAL_REVIEW"
+        ]
+      },
+      {
+        "case": "T15",
+        "status": "EXACT_MATCH",
+        "counts": {
+          "occurrences": 11,
+          "normalized_occurrences": 11,
+          "equal_occurrences": 11,
+          "differing_occurrences": 0,
+          "unique_differing_fields": 0,
+          "invalid_occurrences": 0,
+          "missing_or_unknown_occurrences": 0,
+          "internal_conflict_fields": 0,
+          "uncertain_occurrences": 0,
+          "unassigned_occurrences": 0
+        },
+        "review_required": false,
+        "identified_inventory": "L-00036",
+        "actions": [
+          "ATTACH_DOCUMENT"
+        ]
+      }
+    ],
+    "unit_node_template": "tests/test_document_stabilization.py::test_user_stabilization_contract[Txx]",
+    "unit_scope": "Előre megadott mezők és fixture repository; nincs valódi PDF/LLM/OCR."
+  },
+  "manual_pdf_results": {
+    "evidence_type": "USER_MANUAL_RESULT",
+    "source": "Felhasználói feladat, 2026-11-15; a két kör képernyőképei/CSV-jei és 15 ground_truth.json még nincsenek átadva.",
+    "round1": {
+      "PASS": 1,
+      "PARTIAL": 12,
+      "FAIL": 2,
+      "per_case": "NOT_AVAILABLE"
+    },
+    "round2": {
+      "PASS": 11,
+      "PARTIAL": 3,
+      "FAIL": 1,
+      "partial": [
+        "T10",
+        "T14",
+        "T15"
+      ],
+      "fail": [
+        "T08"
+      ],
+      "pass": [
+        "T01",
+        "T02",
+        "T03",
+        "T04",
+        "T05",
+        "T06",
+        "T07",
+        "T09",
+        "T11",
+        "T12",
+        "T13"
+      ]
+    },
+    "raw_evidence_available": false,
+    "live_model_snapshot": "NOT_AVAILABLE",
+    "rubric_contents": "NOT_AVAILABLE"
+  },
+  "pdf_checks": {
+    "evidence_type": "VERIFIED_FROM_LOG",
+    "source": "evaluation/stabilization_2026-11-14/pdf_checks.json",
+    "results": [
+      {
+        "pdf_sha256": "774f537ab0c8b1ba3b6f0db45b445f9d51629b972d9be714015d66d091476902",
+        "scope": "real Docling, manually annotated LLM stub, fixture SQL reads",
+        "status": "EXACT_MATCH",
+        "counts": {
+          "occurrences": 58,
+          "normalized_occurrences": 58,
+          "equal_occurrences": 58,
+          "differing_occurrences": 0,
+          "unique_differing_fields": 0,
+          "invalid_occurrences": 0,
+          "missing_or_unknown_occurrences": 0,
+          "internal_conflict_fields": 0,
+          "uncertain_occurrences": 0,
+          "unassigned_occurrences": 0
+        },
+        "review_required": false
+      },
+      {
+        "source": "generated independent image-only fixture",
+        "scope": "real local OCR, manual LLM stub, fixture SQL reads",
+        "recognition_gaps": [
+          "quantity",
+          "location"
+        ],
+        "status": "EXACT_MATCH",
+        "counts": {
+          "occurrences": 10,
+          "normalized_occurrences": 10,
+          "equal_occurrences": 8,
+          "differing_occurrences": 0,
+          "unique_differing_fields": 0,
+          "invalid_occurrences": 0,
+          "missing_or_unknown_occurrences": 0,
+          "internal_conflict_fields": 0,
+          "uncertain_occurrences": 2,
+          "unassigned_occurrences": 0
+        },
+        "review_required": true
+      }
+    ]
+  },
+  "matching_benchmark": {
+    "evidence_type": "VERIFIED_FROM_LOG",
+    "source": "evaluation/stabilization_2026-11-14/matching/matching_metrics.json",
+    "report": {
+      "generated_at_utc": "2026-11-14T21:44:05.305594+00:00",
+      "dataset_version": 2,
+      "dataset_sha256": "773aaf4da61ec1bafc1f86619e566b004546eb6895795664f7729d500b58d062",
+      "python": "3.11.9",
+      "settings": {
+        "exact_only": {
+          "target_schema": "public",
+          "target_table": "inventory_items",
+          "strategy": "exact_only",
+          "max_candidates": 100,
+          "max_scan_rows": 1000,
+          "query_timeout_ms": 3000,
+          "connect_timeout_seconds": 5,
+          "max_field_length": 1000,
+          "exact_threshold": 0.95,
+          "likely_threshold": 0.72,
+          "ambiguity_margin": 0.05,
+          "duplicate_threshold": 0.45,
+          "model_conflict_cap": 0.4,
+          "inventory_number_weight": 0.5,
+          "item_code_weight": 0.4,
+          "sub_code_weight": 0.1,
+          "name_weight": 0.3,
+          "location_weight": 0.1,
+          "activation_date_weight": 0.1
+        },
+        "hybrid": {
+          "target_schema": "public",
+          "target_table": "inventory_items",
+          "strategy": "hybrid",
+          "max_candidates": 100,
+          "max_scan_rows": 1000,
+          "query_timeout_ms": 3000,
+          "connect_timeout_seconds": 5,
+          "max_field_length": 1000,
+          "exact_threshold": 0.95,
+          "likely_threshold": 0.72,
+          "ambiguity_margin": 0.05,
+          "duplicate_threshold": 0.45,
+          "model_conflict_cap": 0.4,
+          "inventory_number_weight": 0.5,
+          "item_code_weight": 0.4,
+          "sub_code_weight": 0.1,
+          "name_weight": 0.3,
+          "location_weight": 0.1,
+          "activation_date_weight": 0.1
+        }
+      },
+      "repeats": 5,
+      "dataset_cases": 74,
+      "metrics": {
+        "calibration": {
+          "exact_only": {
+            "cases": 10,
+            "matching": {
+              "true_positive": 2,
+              "false_positive": 0,
+              "false_negative": 5,
+              "precision": 1.0,
+              "recall": 0.2857142857142857,
+              "f1": 0.4444444444444444,
+              "identity_evaluable_cases": 9,
+              "ranking_evaluable_cases": 7,
+              "top_1_accuracy": 0.42857142857142855,
+              "at_k": {
+                "1": {
+                  "precision_at_k": 0.42857142857142855,
+                  "recall_at_k": 0.42857142857142855
+                },
+                "3": {
+                  "precision_at_k": 0.19047619047619047,
+                  "recall_at_k": 0.5714285714285714
+                },
+                "5": {
+                  "precision_at_k": 0.1142857142857143,
+                  "recall_at_k": 0.5714285714285714
+                }
+              }
+            },
+            "decisions": {
+              "status_accuracy": 0.6,
+              "action_set_accuracy": 0.9,
+              "review_accuracy": 1.0,
+              "uncertain_cases": 5,
+              "uncertainty_detection_rate": 1.0,
+              "ambiguity_status_recall": 1.0,
+              "review_rate": 0.8,
+              "abstention_rate": 0.8,
+              "false_automatic_matches": 0,
+              "false_create_proposals": 0,
+              "status_confusion": [
+                {
+                  "expected": "AMBIGUOUS_MATCH",
+                  "predicted": "AMBIGUOUS_MATCH",
+                  "count": 1
+                },
+                {
+                  "expected": "CONFLICTING_DATA",
+                  "predicted": "CONFLICTING_DATA",
+                  "count": 1
+                },
+                {
+                  "expected": "CONFLICTING_DATA",
+                  "predicted": "MULTIPLE_ASSETS",
+                  "count": 1
+                },
+                {
+                  "expected": "ERROR",
+                  "predicted": "SEARCH_INCOMPLETE",
+                  "count": 1
+                },
+                {
+                  "expected": "EXACT_MATCH",
+                  "predicted": "EXACT_MATCH",
+                  "count": 2
+                },
+                {
+                  "expected": "INSUFFICIENT_DATA",
+                  "predicted": "INSUFFICIENT_DATA",
+                  "count": 1
+                },
+                {
+                  "expected": "LIKELY_MATCH",
+                  "predicted": "INSUFFICIENT_DATA",
+                  "count": 2
+                },
+                {
+                  "expected": "NO_MATCH",
+                  "predicted": "NO_MATCH",
+                  "count": 1
+                }
+              ]
+            },
+            "deltas": {
+              "true_positive": 0,
+              "false_positive": 0,
+              "false_negative": 1,
+              "precision": null,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "volume": {
+              "supplied_inventory_rows": 9,
+              "examined_rows": 6,
+              "document_fields": 19
+            },
+            "search_paths": {
+              "asset_groups": 1,
+              "exact_identifiers": 3,
+              "fixture_schema_mismatch": 1,
+              "not_searched": 3,
+              "verified_identifier": 2
+            },
+            "timings": {
+              "candidate_search": {
+                "samples": 50,
+                "mean_ms": 0.0507079903036356,
+                "median_ms": 0.053050112910568714,
+                "p95_ms": 0.12770015746355057
+              },
+              "fuzzy_search": {
+                "samples": 0,
+                "mean_ms": null,
+                "median_ms": null,
+                "p95_ms": null
+              },
+              "inventory_lookup": {
+                "samples": 15,
+                "mean_ms": 0.038386679564913116,
+                "median_ms": 0.03560003824532032,
+                "p95_ms": null
+              },
+              "scoring": {
+                "samples": 50,
+                "mean_ms": 0.11085601057857275,
+                "median_ms": 0.022699940018355846,
+                "p95_ms": 0.33379998058080673
+              },
+              "secondary_lookup": {
+                "samples": 15,
+                "mean_ms": 0.022680048520366352,
+                "median_ms": 0.02210005186498165,
+                "p95_ms": null
+              },
+              "total": {
+                "samples": 50,
+                "mean_ms": 0.634468006901443,
+                "median_ms": 0.6134000141173601,
+                "p95_ms": 1.2173999566584826
+              }
+            }
+          },
+          "hybrid": {
+            "cases": 10,
+            "matching": {
+              "true_positive": 4,
+              "false_positive": 0,
+              "false_negative": 3,
+              "precision": 1.0,
+              "recall": 0.5714285714285714,
+              "f1": 0.7272727272727273,
+              "identity_evaluable_cases": 9,
+              "ranking_evaluable_cases": 7,
+              "top_1_accuracy": 0.7142857142857143,
+              "at_k": {
+                "1": {
+                  "precision_at_k": 0.7142857142857143,
+                  "recall_at_k": 0.7142857142857143
+                },
+                "3": {
+                  "precision_at_k": 0.2857142857142857,
+                  "recall_at_k": 0.8571428571428571
+                },
+                "5": {
+                  "precision_at_k": 0.17142857142857143,
+                  "recall_at_k": 0.8571428571428571
+                }
+              }
+            },
+            "decisions": {
+              "status_accuracy": 0.8,
+              "action_set_accuracy": 1.0,
+              "review_accuracy": 1.0,
+              "uncertain_cases": 5,
+              "uncertainty_detection_rate": 1.0,
+              "ambiguity_status_recall": 1.0,
+              "review_rate": 0.8,
+              "abstention_rate": 0.6,
+              "false_automatic_matches": 0,
+              "false_create_proposals": 0,
+              "status_confusion": [
+                {
+                  "expected": "AMBIGUOUS_MATCH",
+                  "predicted": "AMBIGUOUS_MATCH",
+                  "count": 1
+                },
+                {
+                  "expected": "CONFLICTING_DATA",
+                  "predicted": "CONFLICTING_DATA",
+                  "count": 1
+                },
+                {
+                  "expected": "CONFLICTING_DATA",
+                  "predicted": "MULTIPLE_ASSETS",
+                  "count": 1
+                },
+                {
+                  "expected": "ERROR",
+                  "predicted": "SEARCH_INCOMPLETE",
+                  "count": 1
+                },
+                {
+                  "expected": "EXACT_MATCH",
+                  "predicted": "EXACT_MATCH",
+                  "count": 2
+                },
+                {
+                  "expected": "INSUFFICIENT_DATA",
+                  "predicted": "INSUFFICIENT_DATA",
+                  "count": 1
+                },
+                {
+                  "expected": "LIKELY_MATCH",
+                  "predicted": "LIKELY_MATCH",
+                  "count": 2
+                },
+                {
+                  "expected": "NO_MATCH",
+                  "predicted": "NO_MATCH",
+                  "count": 1
+                }
+              ]
+            },
+            "deltas": {
+              "true_positive": 1,
+              "false_positive": 0,
+              "false_negative": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "volume": {
+              "supplied_inventory_rows": 9,
+              "examined_rows": 12,
+              "document_fields": 19
+            },
+            "search_paths": {
+              "asset_groups": 1,
+              "fixture_schema_mismatch": 1,
+              "full_table": 5,
+              "not_searched": 1,
+              "verified_identifier": 2
+            },
+            "timings": {
+              "candidate_search": {
+                "samples": 50,
+                "mean_ms": 0.08428598754107952,
+                "median_ms": 0.08000002708286047,
+                "p95_ms": 0.1909998245537281
+              },
+              "fuzzy_search": {
+                "samples": 25,
+                "mean_ms": 0.06629198789596558,
+                "median_ms": 0.0771998893469572,
+                "p95_ms": 0.08829985745251179
+              },
+              "inventory_lookup": {
+                "samples": 15,
+                "mean_ms": 0.03452665793399016,
+                "median_ms": 0.0342000275850296,
+                "p95_ms": null
+              },
+              "scoring": {
+                "samples": 50,
+                "mean_ms": 0.16424399334937334,
+                "median_ms": 0.19055011216551065,
+                "p95_ms": 0.3782000858336687
+              },
+              "secondary_lookup": {
+                "samples": 15,
+                "mean_ms": 0.018633374323447544,
+                "median_ms": 0.021600164473056793,
+                "p95_ms": null
+              },
+              "total": {
+                "samples": 50,
+                "mean_ms": 0.7787680020555854,
+                "median_ms": 0.7760999724268913,
+                "p95_ms": 1.3180999085307121
+              }
+            }
+          }
+        },
+        "test": {
+          "exact_only": {
+            "cases": 64,
+            "matching": {
+              "true_positive": 25,
+              "false_positive": 0,
+              "false_negative": 22,
+              "precision": 1.0,
+              "recall": 0.5319148936170213,
+              "f1": 0.6944444444444444,
+              "identity_evaluable_cases": 62,
+              "ranking_evaluable_cases": 47,
+              "top_1_accuracy": 0.6170212765957447,
+              "at_k": {
+                "1": {
+                  "precision_at_k": 0.6170212765957447,
+                  "recall_at_k": 0.6170212765957447
+                },
+                "3": {
+                  "precision_at_k": 0.21985815602836878,
+                  "recall_at_k": 0.6595744680851063
+                },
+                "5": {
+                  "precision_at_k": 0.13191489361702127,
+                  "recall_at_k": 0.6595744680851063
+                }
+              }
+            },
+            "decisions": {
+              "status_accuracy": 0.765625,
+              "action_set_accuracy": 0.84375,
+              "review_accuracy": 1.0,
+              "uncertain_cases": 27,
+              "uncertainty_detection_rate": 1.0,
+              "ambiguity_status_recall": 0.5,
+              "review_rate": 0.796875,
+              "abstention_rate": 0.609375,
+              "false_automatic_matches": 0,
+              "false_create_proposals": 0,
+              "status_confusion": [
+                {
+                  "expected": "AMBIGUOUS_MATCH",
+                  "predicted": "AMBIGUOUS_MATCH",
+                  "count": 2
+                },
+                {
+                  "expected": "AMBIGUOUS_MATCH",
+                  "predicted": "INSUFFICIENT_DATA",
+                  "count": 2
+                },
+                {
+                  "expected": "CONFLICTING_DATA",
+                  "predicted": "CONFLICTING_DATA",
+                  "count": 7
+                },
+                {
+                  "expected": "CONFLICTING_DATA",
+                  "predicted": "INSUFFICIENT_DATA",
+                  "count": 3
+                },
+                {
+                  "expected": "ERROR",
+                  "predicted": "ERROR",
+                  "count": 1
+                },
+                {
+                  "expected": "EXACT_MATCH",
+                  "predicted": "EXACT_MATCH",
+                  "count": 21
+                },
+                {
+                  "expected": "INSUFFICIENT_DATA",
+                  "predicted": "CONFLICTING_DATA",
+                  "count": 1
+                },
+                {
+                  "expected": "INSUFFICIENT_DATA",
+                  "predicted": "EXACT_MATCH",
+                  "count": 1
+                },
+                {
+                  "expected": "INSUFFICIENT_DATA",
+                  "predicted": "INSUFFICIENT_DATA",
+                  "count": 3
+                },
+                {
+                  "expected": "LIKELY_MATCH",
+                  "predicted": "INSUFFICIENT_DATA",
+                  "count": 7
+                },
+                {
+                  "expected": "LIKELY_MATCH",
+                  "predicted": "LIKELY_MATCH",
+                  "count": 2
+                },
+                {
+                  "expected": "NO_MATCH",
+                  "predicted": "NO_MATCH",
+                  "count": 10
+                },
+                {
+                  "expected": "SEARCH_INCOMPLETE",
+                  "predicted": "LIKELY_MATCH",
+                  "count": 1
+                },
+                {
+                  "expected": "SEARCH_INCOMPLETE",
+                  "predicted": "SEARCH_INCOMPLETE",
+                  "count": 3
+                }
+              ]
+            },
+            "deltas": {
+              "true_positive": 8,
+              "false_positive": 0,
+              "false_negative": 5,
+              "precision": 1.0,
+              "recall": 0.6153846153846154,
+              "f1": 0.7619047619047619
+            },
+            "volume": {
+              "supplied_inventory_rows": 5166,
+              "examined_rows": 35,
+              "document_fields": 148
+            },
+            "search_paths": {
+              "exact_identifiers": 16,
+              "fixture_partial": 2,
+              "fixture_timeout": 1,
+              "not_searched": 21,
+              "verified_identifier": 24
+            },
+            "timings": {
+              "candidate_search": {
+                "samples": 320,
+                "mean_ms": 0.1391415629768744,
+                "median_ms": 0.056849909014999866,
+                "p95_ms": 0.1129999291151762
+              },
+              "fuzzy_search": {
+                "samples": 0,
+                "mean_ms": null,
+                "median_ms": null,
+                "p95_ms": null
+              },
+              "inventory_lookup": {
+                "samples": 75,
+                "mean_ms": 0.39773466686407727,
+                "median_ms": 0.027399975806474686,
+                "p95_ms": 4.283899907022715
+              },
+              "scoring": {
+                "samples": 320,
+                "mean_ms": 0.11259187231189571,
+                "median_ms": 0.025999965146183968,
+                "p95_ms": 0.32110000029206276
+              },
+              "secondary_lookup": {
+                "samples": 145,
+                "mean_ms": 0.026004136829026813,
+                "median_ms": 0.026999972760677338,
+                "p95_ms": 0.04109996370971203
+              },
+              "total": {
+                "samples": 320,
+                "mean_ms": 0.7263046856678557,
+                "median_ms": 0.5447999574244022,
+                "p95_ms": 1.3650998007506132
+              }
+            }
+          },
+          "hybrid": {
+            "cases": 64,
+            "matching": {
+              "true_positive": 31,
+              "false_positive": 0,
+              "false_negative": 16,
+              "precision": 1.0,
+              "recall": 0.6595744680851063,
+              "f1": 0.7948717948717948,
+              "identity_evaluable_cases": 62,
+              "ranking_evaluable_cases": 47,
+              "top_1_accuracy": 0.7872340425531915,
+              "at_k": {
+                "1": {
+                  "precision_at_k": 0.7872340425531915,
+                  "recall_at_k": 0.7872340425531915
+                },
+                "3": {
+                  "precision_at_k": 0.2907801418439716,
+                  "recall_at_k": 0.8723404255319149
+                },
+                "5": {
+                  "precision_at_k": 0.17446808510638298,
+                  "recall_at_k": 0.8723404255319149
+                }
+              }
+            },
+            "decisions": {
+              "status_accuracy": 0.921875,
+              "action_set_accuracy": 0.953125,
+              "review_accuracy": 1.0,
+              "uncertain_cases": 27,
+              "uncertainty_detection_rate": 1.0,
+              "ambiguity_status_recall": 1.0,
+              "review_rate": 0.796875,
+              "abstention_rate": 0.515625,
+              "false_automatic_matches": 0,
+              "false_create_proposals": 0,
+              "status_confusion": [
+                {
+                  "expected": "AMBIGUOUS_MATCH",
+                  "predicted": "AMBIGUOUS_MATCH",
+                  "count": 4
+                },
+                {
+                  "expected": "CONFLICTING_DATA",
+                  "predicted": "CONFLICTING_DATA",
+                  "count": 7
+                },
+                {
+                  "expected": "CONFLICTING_DATA",
+                  "predicted": "INSUFFICIENT_DATA",
+                  "count": 1
+                },
+                {
+                  "expected": "CONFLICTING_DATA",
+                  "predicted": "NO_MATCH",
+                  "count": 2
+                },
+                {
+                  "expected": "ERROR",
+                  "predicted": "ERROR",
+                  "count": 1
+                },
+                {
+                  "expected": "EXACT_MATCH",
+                  "predicted": "EXACT_MATCH",
+                  "count": 21
+                },
+                {
+                  "expected": "INSUFFICIENT_DATA",
+                  "predicted": "CONFLICTING_DATA",
+                  "count": 1
+                },
+                {
+                  "expected": "INSUFFICIENT_DATA",
+                  "predicted": "EXACT_MATCH",
+                  "count": 1
+                },
+                {
+                  "expected": "INSUFFICIENT_DATA",
+                  "predicted": "INSUFFICIENT_DATA",
+                  "count": 3
+                },
+                {
+                  "expected": "LIKELY_MATCH",
+                  "predicted": "LIKELY_MATCH",
+                  "count": 9
+                },
+                {
+                  "expected": "NO_MATCH",
+                  "predicted": "NO_MATCH",
+                  "count": 10
+                },
+                {
+                  "expected": "SEARCH_INCOMPLETE",
+                  "predicted": "SEARCH_INCOMPLETE",
+                  "count": 4
+                }
+              ]
+            },
+            "deltas": {
+              "true_positive": 11,
+              "false_positive": 0,
+              "false_negative": 2,
+              "precision": 1.0,
+              "recall": 0.8461538461538461,
+              "f1": 0.9166666666666666
+            },
+            "volume": {
+              "supplied_inventory_rows": 5166,
+              "examined_rows": 1169,
+              "document_fields": 148
+            },
+            "search_paths": {
+              "filtered_subset": 1,
+              "fixture_partial": 2,
+              "fixture_timeout": 1,
+              "full_table": 26,
+              "not_searched": 10,
+              "verified_identifier": 24
+            },
+            "timings": {
+              "candidate_search": {
+                "samples": 320,
+                "mean_ms": 0.46541750270989724,
+                "median_ms": 0.09190000128000975,
+                "p95_ms": 0.22879987955093384
+              },
+              "fuzzy_search": {
+                "samples": 140,
+                "mean_ms": 0.6961985674154546,
+                "median_ms": 0.07430010009557009,
+                "p95_ms": 0.14319992624223232
+              },
+              "inventory_lookup": {
+                "samples": 75,
+                "mean_ms": 0.43300399867196876,
+                "median_ms": 0.03600004129111767,
+                "p95_ms": 4.507499979808927
+              },
+              "scoring": {
+                "samples": 320,
+                "mean_ms": 0.43341563214198686,
+                "median_ms": 0.21820003166794777,
+                "p95_ms": 0.47280010767281055
+              },
+              "secondary_lookup": {
+                "samples": 145,
+                "mean_ms": 0.028204134312169307,
+                "median_ms": 0.027999980375170708,
+                "p95_ms": 0.04910002462565899
+              },
+              "total": {
+                "samples": 320,
+                "mean_ms": 1.4372584417287726,
+                "median_ms": 0.8708500536158681,
+                "p95_ms": 1.693699974566698
+              }
+            }
+          }
+        }
+      },
+      "measurement_scope": "Offline synthetic retrieval and actual matching service; no LLM or PostgreSQL latency.",
+      "reference_policy": "Frozen manual expectations may disagree with implementation; discrepancies are retained in CSV.",
+      "implementation_sha256": "d75badeb33bf74a8e5c2fd448a94aa469d6cfcea7db4ac22e29a621bda83ca65",
+      "test_cohorts": {
+        "inventory_unique": {
+          "exact_only": {
+            "cases": 12,
+            "matching": {
+              "true_positive": 5,
+              "false_positive": 0,
+              "false_negative": 4,
+              "precision": 1.0,
+              "recall": 0.5555555555555556,
+              "f1": 0.7142857142857143,
+              "identity_evaluable_cases": 12,
+              "ranking_evaluable_cases": 9,
+              "top_1_accuracy": 0.6666666666666666,
+              "at_k": {
+                "1": {
+                  "precision_at_k": 0.6666666666666666,
+                  "recall_at_k": 0.6666666666666666
+                },
+                "3": {
+                  "precision_at_k": 0.2222222222222222,
+                  "recall_at_k": 0.6666666666666666
+                },
+                "5": {
+                  "precision_at_k": 0.13333333333333333,
+                  "recall_at_k": 0.6666666666666666
+                }
+              }
+            },
+            "decisions": {
+              "status_accuracy": 0.8333333333333334,
+              "action_set_accuracy": 0.9166666666666666,
+              "review_accuracy": 1.0,
+              "uncertain_cases": 2,
+              "uncertainty_detection_rate": 1.0,
+              "ambiguity_status_recall": null,
+              "review_rate": 0.6666666666666666,
+              "abstention_rate": 0.5833333333333334,
+              "false_automatic_matches": 0,
+              "false_create_proposals": 0,
+              "status_confusion": [
+                {
+                  "expected": "CONFLICTING_DATA",
+                  "predicted": "CONFLICTING_DATA",
+                  "count": 2
+                },
+                {
+                  "expected": "EXACT_MATCH",
+                  "predicted": "EXACT_MATCH",
+                  "count": 5
+                },
+                {
+                  "expected": "LIKELY_MATCH",
+                  "predicted": "INSUFFICIENT_DATA",
+                  "count": 2
+                },
+                {
+                  "expected": "NO_MATCH",
+                  "predicted": "NO_MATCH",
+                  "count": 3
+                }
+              ]
+            },
+            "deltas": {
+              "true_positive": 1,
+              "false_positive": 0,
+              "false_negative": 1,
+              "precision": 1.0,
+              "recall": 0.5,
+              "f1": 0.6666666666666666
+            },
+            "volume": {
+              "supplied_inventory_rows": 4011,
+              "examined_rows": 6,
+              "document_fields": 24
+            },
+            "search_paths": {
+              "exact_identifiers": 3,
+              "not_searched": 3,
+              "verified_identifier": 6
+            },
+            "timings": {
+              "candidate_search": {
+                "samples": 60,
+                "mean_ms": 0.42260833239803713,
+                "median_ms": 0.05950010381639004,
+                "p95_ms": 4.3351000640541315
+              },
+              "fuzzy_search": {
+                "samples": 0,
+                "mean_ms": null,
+                "median_ms": null,
+                "p95_ms": null
+              },
+              "inventory_lookup": {
+                "samples": 40,
+                "mean_ms": 0.5777749931439757,
+                "median_ms": 0.026950030587613583,
+                "p95_ms": 4.525299882516265
+              },
+              "scoring": {
+                "samples": 60,
+                "mean_ms": 0.13282664585858583,
+                "median_ms": 0.09330001194030046,
+                "p95_ms": 0.45419996604323387
+              },
+              "secondary_lookup": {
+                "samples": 5,
+                "mean_ms": 0.027539953589439392,
+                "median_ms": 0.0266998540610075,
+                "p95_ms": null
+              },
+              "total": {
+                "samples": 60,
+                "mean_ms": 1.0179949924349785,
+                "median_ms": 0.5317999748513103,
+                "p95_ms": 5.50389988347888
+              }
+            }
+          },
+          "hybrid": {
+            "cases": 12,
+            "matching": {
+              "true_positive": 7,
+              "false_positive": 0,
+              "false_negative": 2,
+              "precision": 1.0,
+              "recall": 0.7777777777777778,
+              "f1": 0.875,
+              "identity_evaluable_cases": 12,
+              "ranking_evaluable_cases": 9,
+              "top_1_accuracy": 0.8888888888888888,
+              "at_k": {
+                "1": {
+                  "precision_at_k": 0.8888888888888888,
+                  "recall_at_k": 0.8888888888888888
+                },
+                "3": {
+                  "precision_at_k": 0.2962962962962963,
+                  "recall_at_k": 0.8888888888888888
+                },
+                "5": {
+                  "precision_at_k": 0.17777777777777778,
+                  "recall_at_k": 0.8888888888888888
+                }
+              }
+            },
+            "decisions": {
+              "status_accuracy": 1.0,
+              "action_set_accuracy": 1.0,
+              "review_accuracy": 1.0,
+              "uncertain_cases": 2,
+              "uncertainty_detection_rate": 1.0,
+              "ambiguity_status_recall": null,
+              "review_rate": 0.6666666666666666,
+              "abstention_rate": 0.4166666666666667,
+              "false_automatic_matches": 0,
+              "false_create_proposals": 0,
+              "status_confusion": [
+                {
+                  "expected": "CONFLICTING_DATA",
+                  "predicted": "CONFLICTING_DATA",
+                  "count": 2
+                },
+                {
+                  "expected": "EXACT_MATCH",
+                  "predicted": "EXACT_MATCH",
+                  "count": 5
+                },
+                {
+                  "expected": "LIKELY_MATCH",
+                  "predicted": "LIKELY_MATCH",
+                  "count": 2
+                },
+                {
+                  "expected": "NO_MATCH",
+                  "predicted": "NO_MATCH",
+                  "count": 3
+                }
+              ]
+            },
+            "deltas": {
+              "true_positive": 2,
+              "false_positive": 0,
+              "false_negative": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "volume": {
+              "supplied_inventory_rows": 4011,
+              "examined_rows": 10,
+              "document_fields": 24
+            },
+            "search_paths": {
+              "full_table": 5,
+              "not_searched": 1,
+              "verified_identifier": 6
+            },
+            "timings": {
+              "candidate_search": {
+                "samples": 60,
+                "mean_ms": 0.48745165889461833,
+                "median_ms": 0.09624997619539499,
+                "p95_ms": 4.569999873638153
+              },
+              "fuzzy_search": {
+                "samples": 25,
+                "mean_ms": 0.05185202695429325,
+                "median_ms": 0.0646000262349844,
+                "p95_ms": 0.09150011464953423
+              },
+              "inventory_lookup": {
+                "samples": 40,
+                "mean_ms": 0.6234525062609464,
+                "median_ms": 0.03515009302645922,
+                "p95_ms": 4.673300078138709
+              },
+              "scoring": {
+                "samples": 60,
+                "mean_ms": 0.2234366605989635,
+                "median_ms": 0.23229990620166063,
+                "p95_ms": 0.3978998865932226
+              },
+              "secondary_lookup": {
+                "samples": 5,
+                "mean_ms": 0.037140026688575745,
+                "median_ms": 0.03779982216656208,
+                "p95_ms": null
+              },
+              "total": {
+                "samples": 60,
+                "mean_ms": 1.2968400221628447,
+                "median_ms": 0.8832000894472003,
+                "p95_ms": 5.683599971234798
+              }
+            }
+          }
+        },
+        "no_inventory_unique": {
+          "exact_only": {
+            "cases": 52,
+            "matching": {
+              "true_positive": 20,
+              "false_positive": 0,
+              "false_negative": 18,
+              "precision": 1.0,
+              "recall": 0.5263157894736842,
+              "f1": 0.6896551724137931,
+              "identity_evaluable_cases": 50,
+              "ranking_evaluable_cases": 38,
+              "top_1_accuracy": 0.6052631578947368,
+              "at_k": {
+                "1": {
+                  "precision_at_k": 0.6052631578947368,
+                  "recall_at_k": 0.6052631578947368
+                },
+                "3": {
+                  "precision_at_k": 0.21929824561403508,
+                  "recall_at_k": 0.6578947368421053
+                },
+                "5": {
+                  "precision_at_k": 0.13157894736842107,
+                  "recall_at_k": 0.6578947368421053
+                }
+              }
+            },
+            "decisions": {
+              "status_accuracy": 0.75,
+              "action_set_accuracy": 0.8269230769230769,
+              "review_accuracy": 1.0,
+              "uncertain_cases": 25,
+              "uncertainty_detection_rate": 1.0,
+              "ambiguity_status_recall": 0.5,
+              "review_rate": 0.8269230769230769,
+              "abstention_rate": 0.6153846153846154,
+              "false_automatic_matches": 0,
+              "false_create_proposals": 0,
+              "status_confusion": [
+                {
+                  "expected": "AMBIGUOUS_MATCH",
+                  "predicted": "AMBIGUOUS_MATCH",
+                  "count": 2
+                },
+                {
+                  "expected": "AMBIGUOUS_MATCH",
+                  "predicted": "INSUFFICIENT_DATA",
+                  "count": 2
+                },
+                {
+                  "expected": "CONFLICTING_DATA",
+                  "predicted": "CONFLICTING_DATA",
+                  "count": 5
+                },
+                {
+                  "expected": "CONFLICTING_DATA",
+                  "predicted": "INSUFFICIENT_DATA",
+                  "count": 3
+                },
+                {
+                  "expected": "ERROR",
+                  "predicted": "ERROR",
+                  "count": 1
+                },
+                {
+                  "expected": "EXACT_MATCH",
+                  "predicted": "EXACT_MATCH",
+                  "count": 16
+                },
+                {
+                  "expected": "INSUFFICIENT_DATA",
+                  "predicted": "CONFLICTING_DATA",
+                  "count": 1
+                },
+                {
+                  "expected": "INSUFFICIENT_DATA",
+                  "predicted": "EXACT_MATCH",
+                  "count": 1
+                },
+                {
+                  "expected": "INSUFFICIENT_DATA",
+                  "predicted": "INSUFFICIENT_DATA",
+                  "count": 3
+                },
+                {
+                  "expected": "LIKELY_MATCH",
+                  "predicted": "INSUFFICIENT_DATA",
+                  "count": 5
+                },
+                {
+                  "expected": "LIKELY_MATCH",
+                  "predicted": "LIKELY_MATCH",
+                  "count": 2
+                },
+                {
+                  "expected": "NO_MATCH",
+                  "predicted": "NO_MATCH",
+                  "count": 7
+                },
+                {
+                  "expected": "SEARCH_INCOMPLETE",
+                  "predicted": "LIKELY_MATCH",
+                  "count": 1
+                },
+                {
+                  "expected": "SEARCH_INCOMPLETE",
+                  "predicted": "SEARCH_INCOMPLETE",
+                  "count": 3
+                }
+              ]
+            },
+            "deltas": {
+              "true_positive": 7,
+              "false_positive": 0,
+              "false_negative": 4,
+              "precision": 1.0,
+              "recall": 0.6363636363636364,
+              "f1": 0.7777777777777778
+            },
+            "volume": {
+              "supplied_inventory_rows": 1155,
+              "examined_rows": 29,
+              "document_fields": 124
+            },
+            "search_paths": {
+              "exact_identifiers": 13,
+              "fixture_partial": 2,
+              "fixture_timeout": 1,
+              "not_searched": 18,
+              "verified_identifier": 18
+            },
+            "timings": {
+              "candidate_search": {
+                "samples": 260,
+                "mean_ms": 0.07372615464891379,
+                "median_ms": 0.056849909014999866,
+                "p95_ms": 0.10659988038241863
+              },
+              "fuzzy_search": {
+                "samples": 0,
+                "mean_ms": null,
+                "median_ms": null,
+                "p95_ms": null
+              },
+              "inventory_lookup": {
+                "samples": 35,
+                "mean_ms": 0.1919742939727647,
+                "median_ms": 0.031800009310245514,
+                "p95_ms": 1.275600166991353
+              },
+              "scoring": {
+                "samples": 260,
+                "mean_ms": 0.10792230918573645,
+                "median_ms": 0.02559996210038662,
+                "p95_ms": 0.31260005198419094
+              },
+              "secondary_lookup": {
+                "samples": 140,
+                "mean_ms": 0.02594928623044065,
+                "median_ms": 0.026999972760677338,
+                "p95_ms": 0.04109996370971203
+              },
+              "total": {
+                "samples": 260,
+                "mean_ms": 0.6589915379523658,
+                "median_ms": 0.5447999574244022,
+                "p95_ms": 1.310399966314435
+              }
+            }
+          },
+          "hybrid": {
+            "cases": 52,
+            "matching": {
+              "true_positive": 24,
+              "false_positive": 0,
+              "false_negative": 14,
+              "precision": 1.0,
+              "recall": 0.631578947368421,
+              "f1": 0.7741935483870968,
+              "identity_evaluable_cases": 50,
+              "ranking_evaluable_cases": 38,
+              "top_1_accuracy": 0.7631578947368421,
+              "at_k": {
+                "1": {
+                  "precision_at_k": 0.7631578947368421,
+                  "recall_at_k": 0.7631578947368421
+                },
+                "3": {
+                  "precision_at_k": 0.2894736842105263,
+                  "recall_at_k": 0.868421052631579
+                },
+                "5": {
+                  "precision_at_k": 0.1736842105263158,
+                  "recall_at_k": 0.868421052631579
+                }
+              }
+            },
+            "decisions": {
+              "status_accuracy": 0.9038461538461539,
+              "action_set_accuracy": 0.9423076923076923,
+              "review_accuracy": 1.0,
+              "uncertain_cases": 25,
+              "uncertainty_detection_rate": 1.0,
+              "ambiguity_status_recall": 1.0,
+              "review_rate": 0.8269230769230769,
+              "abstention_rate": 0.5384615384615384,
+              "false_automatic_matches": 0,
+              "false_create_proposals": 0,
+              "status_confusion": [
+                {
+                  "expected": "AMBIGUOUS_MATCH",
+                  "predicted": "AMBIGUOUS_MATCH",
+                  "count": 4
+                },
+                {
+                  "expected": "CONFLICTING_DATA",
+                  "predicted": "CONFLICTING_DATA",
+                  "count": 5
+                },
+                {
+                  "expected": "CONFLICTING_DATA",
+                  "predicted": "INSUFFICIENT_DATA",
+                  "count": 1
+                },
+                {
+                  "expected": "CONFLICTING_DATA",
+                  "predicted": "NO_MATCH",
+                  "count": 2
+                },
+                {
+                  "expected": "ERROR",
+                  "predicted": "ERROR",
+                  "count": 1
+                },
+                {
+                  "expected": "EXACT_MATCH",
+                  "predicted": "EXACT_MATCH",
+                  "count": 16
+                },
+                {
+                  "expected": "INSUFFICIENT_DATA",
+                  "predicted": "CONFLICTING_DATA",
+                  "count": 1
+                },
+                {
+                  "expected": "INSUFFICIENT_DATA",
+                  "predicted": "EXACT_MATCH",
+                  "count": 1
+                },
+                {
+                  "expected": "INSUFFICIENT_DATA",
+                  "predicted": "INSUFFICIENT_DATA",
+                  "count": 3
+                },
+                {
+                  "expected": "LIKELY_MATCH",
+                  "predicted": "LIKELY_MATCH",
+                  "count": 7
+                },
+                {
+                  "expected": "NO_MATCH",
+                  "predicted": "NO_MATCH",
+                  "count": 7
+                },
+                {
+                  "expected": "SEARCH_INCOMPLETE",
+                  "predicted": "SEARCH_INCOMPLETE",
+                  "count": 4
+                }
+              ]
+            },
+            "deltas": {
+              "true_positive": 9,
+              "false_positive": 0,
+              "false_negative": 2,
+              "precision": 1.0,
+              "recall": 0.8181818181818182,
+              "f1": 0.9
+            },
+            "volume": {
+              "supplied_inventory_rows": 1155,
+              "examined_rows": 1159,
+              "document_fields": 124
+            },
+            "search_paths": {
+              "filtered_subset": 1,
+              "fixture_partial": 2,
+              "fixture_timeout": 1,
+              "full_table": 21,
+              "not_searched": 9,
+              "verified_identifier": 18
+            },
+            "timings": {
+              "candidate_search": {
+                "samples": 260,
+                "mean_ms": 0.46033269743650007,
+                "median_ms": 0.09130011312663555,
+                "p95_ms": 0.21319999359548092
+              },
+              "fuzzy_search": {
+                "samples": 115,
+                "mean_ms": 0.8362739022983157,
+                "median_ms": 0.0792001374065876,
+                "p95_ms": 0.18659979104995728
+              },
+              "inventory_lookup": {
+                "samples": 35,
+                "mean_ms": 0.21534856142742292,
+                "median_ms": 0.0366999302059412,
+                "p95_ms": 1.351300161331892
+              },
+              "scoring": {
+                "samples": 260,
+                "mean_ms": 0.4818723178826846,
+                "median_ms": 0.21385005675256252,
+                "p95_ms": 0.5108998157083988
+              },
+              "secondary_lookup": {
+                "samples": 140,
+                "mean_ms": 0.027884995298726217,
+                "median_ms": 0.027850037440657616,
+                "p95_ms": 0.04910002462565899
+              },
+              "total": {
+                "samples": 260,
+                "mean_ms": 1.4696626923978329,
+                "median_ms": 0.8456000359728932,
+                "p95_ms": 1.4731001574546099
+              }
+            }
+          }
+        }
+      },
+      "libraries": {
+        "rapidfuzz": "3.14.6",
+        "pydantic": "2.12.5",
+        "psycopg2-binary": "2.9.11"
+      },
+      "hybrid_minus_baseline": {
+        "calibration": {
+          "precision": 0.0,
+          "recall": 0.2857142857142857,
+          "f1": 0.2828282828282829,
+          "top_1_accuracy": 0.28571428571428575
+        },
+        "test": {
+          "precision": 0.0,
+          "recall": 0.12765957446808507,
+          "f1": 0.1004273504273504,
+          "top_1_accuracy": 0.17021276595744683
+        }
+      }
+    },
+    "independently_recomputed_from_csv": {
+      "exact_only": {
+        "true_positive": 25,
+        "false_positive": 0,
+        "false_negative": 22,
+        "precision": 1.0,
+        "recall": 0.5319148936170213,
+        "f1": 0.6944444444444444,
+        "top_1_accuracy": 0.6170212765957447
+      },
+      "hybrid": {
+        "true_positive": 31,
+        "false_positive": 0,
+        "false_negative": 16,
+        "precision": 1.0,
+        "recall": 0.6595744680851063,
+        "f1": 0.7948717948717948,
+        "top_1_accuracy": 0.7872340425531915
+      }
+    },
+    "fixture_hash_matches": true,
+    "source_aggregate_matches": true
+  },
+  "older_matching_comparison": {
+    "source": "evaluation/results/matching_metrics.json",
+    "generated_at_utc": "2026-10-17T10:04:03.494402+00:00",
+    "test_metrics": {
+      "exact_only": {
+        "cases": 64,
+        "matching": {
+          "true_positive": 25,
+          "false_positive": 0,
+          "false_negative": 22,
+          "precision": 1.0,
+          "recall": 0.5319148936170213,
+          "f1": 0.6944444444444444,
+          "identity_evaluable_cases": 62,
+          "ranking_evaluable_cases": 47,
+          "top_1_accuracy": 0.6382978723404256,
+          "at_k": {
+            "1": {
+              "precision_at_k": 0.6382978723404256,
+              "recall_at_k": 0.6382978723404256
+            },
+            "3": {
+              "precision_at_k": 0.21985815602836878,
+              "recall_at_k": 0.6595744680851063
+            },
+            "5": {
+              "precision_at_k": 0.13191489361702127,
+              "recall_at_k": 0.6595744680851063
+            }
+          }
+        },
+        "decisions": {
+          "status_accuracy": 0.78125,
+          "action_set_accuracy": 0.84375,
+          "review_accuracy": 1.0,
+          "uncertain_cases": 27,
+          "uncertainty_detection_rate": 1.0,
+          "ambiguity_status_recall": 0.5,
+          "review_rate": 0.796875,
+          "abstention_rate": 0.609375,
+          "false_automatic_matches": 0,
+          "false_create_proposals": 0,
+          "status_confusion": [
+            {
+              "expected": "AMBIGUOUS_MATCH",
+              "predicted": "AMBIGUOUS_MATCH",
+              "count": 2
+            },
+            {
+              "expected": "AMBIGUOUS_MATCH",
+              "predicted": "INSUFFICIENT_DATA",
+              "count": 2
+            },
+            {
+              "expected": "CONFLICTING_DATA",
+              "predicted": "CONFLICTING_DATA",
+              "count": 8
+            },
+            {
+              "expected": "CONFLICTING_DATA",
+              "predicted": "INSUFFICIENT_DATA",
+              "count": 2
+            },
+            {
+              "expected": "ERROR",
+              "predicted": "ERROR",
+              "count": 1
+            },
+            {
+              "expected": "EXACT_MATCH",
+              "predicted": "EXACT_MATCH",
+              "count": 21
+            },
+            {
+              "expected": "INSUFFICIENT_DATA",
+              "predicted": "CONFLICTING_DATA",
+              "count": 1
+            },
+            {
+              "expected": "INSUFFICIENT_DATA",
+              "predicted": "EXACT_MATCH",
+              "count": 1
+            },
+            {
+              "expected": "INSUFFICIENT_DATA",
+              "predicted": "INSUFFICIENT_DATA",
+              "count": 3
+            },
+            {
+              "expected": "LIKELY_MATCH",
+              "predicted": "INSUFFICIENT_DATA",
+              "count": 7
+            },
+            {
+              "expected": "LIKELY_MATCH",
+              "predicted": "LIKELY_MATCH",
+              "count": 2
+            },
+            {
+              "expected": "NO_MATCH",
+              "predicted": "NO_MATCH",
+              "count": 10
+            },
+            {
+              "expected": "SEARCH_INCOMPLETE",
+              "predicted": "LIKELY_MATCH",
+              "count": 1
+            },
+            {
+              "expected": "SEARCH_INCOMPLETE",
+              "predicted": "SEARCH_INCOMPLETE",
+              "count": 3
+            }
+          ]
+        },
+        "deltas": {
+          "true_positive": 8,
+          "false_positive": 0,
+          "false_negative": 5,
+          "precision": 1.0,
+          "recall": 0.6153846153846154,
+          "f1": 0.7619047619047619
+        },
+        "volume": {
+          "supplied_inventory_rows": 5166,
+          "examined_rows": 36,
+          "document_fields": 148
+        },
+        "search_paths": {
+          "exact_identifiers": 17,
+          "fixture_partial": 2,
+          "fixture_timeout": 1,
+          "not_searched": 21,
+          "verified_identifier": 23
+        },
+        "timings": {
+          "candidate_search": {
+            "samples": 320,
+            "mean_ms": 0.12468438217183575,
+            "median_ms": 0.0527501106262207,
+            "p95_ms": 0.1034000888466835
+          },
+          "fuzzy_search": {
+            "samples": 0,
+            "mean_ms": null,
+            "median_ms": null,
+            "p95_ms": null
+          },
+          "inventory_lookup": {
+            "samples": 75,
+            "mean_ms": 0.364937341461579,
+            "median_ms": 0.008999835699796677,
+            "p95_ms": 4.0339999832212925
+          },
+          "scoring": {
+            "samples": 320,
+            "mean_ms": 0.11853093019453809,
+            "median_ms": 0.030599767342209816,
+            "p95_ms": 0.29009999707341194
+          },
+          "secondary_lookup": {
+            "samples": 150,
+            "mean_ms": 0.00855734571814537,
+            "median_ms": 0.007899943739175797,
+            "p95_ms": 0.010499730706214905
+          },
+          "total": {
+            "samples": 320,
+            "mean_ms": 0.639050941390451,
+            "median_ms": 0.48569985665380955,
+            "p95_ms": 1.016200054436922
+          }
+        }
+      },
+      "hybrid": {
+        "cases": 64,
+        "matching": {
+          "true_positive": 31,
+          "false_positive": 0,
+          "false_negative": 16,
+          "precision": 1.0,
+          "recall": 0.6595744680851063,
+          "f1": 0.7948717948717948,
+          "identity_evaluable_cases": 62,
+          "ranking_evaluable_cases": 47,
+          "top_1_accuracy": 0.8085106382978723,
+          "at_k": {
+            "1": {
+              "precision_at_k": 0.8085106382978723,
+              "recall_at_k": 0.8085106382978723
+            },
+            "3": {
+              "precision_at_k": 0.2907801418439716,
+              "recall_at_k": 0.8723404255319149
+            },
+            "5": {
+              "precision_at_k": 0.17446808510638298,
+              "recall_at_k": 0.8723404255319149
+            }
+          }
+        },
+        "decisions": {
+          "status_accuracy": 0.9375,
+          "action_set_accuracy": 0.953125,
+          "review_accuracy": 1.0,
+          "uncertain_cases": 27,
+          "uncertainty_detection_rate": 1.0,
+          "ambiguity_status_recall": 1.0,
+          "review_rate": 0.796875,
+          "abstention_rate": 0.515625,
+          "false_automatic_matches": 0,
+          "false_create_proposals": 0,
+          "status_confusion": [
+            {
+              "expected": "AMBIGUOUS_MATCH",
+              "predicted": "AMBIGUOUS_MATCH",
+              "count": 4
+            },
+            {
+              "expected": "CONFLICTING_DATA",
+              "predicted": "CONFLICTING_DATA",
+              "count": 8
+            },
+            {
+              "expected": "CONFLICTING_DATA",
+              "predicted": "NO_MATCH",
+              "count": 2
+            },
+            {
+              "expected": "ERROR",
+              "predicted": "ERROR",
+              "count": 1
+            },
+            {
+              "expected": "EXACT_MATCH",
+              "predicted": "EXACT_MATCH",
+              "count": 21
+            },
+            {
+              "expected": "INSUFFICIENT_DATA",
+              "predicted": "CONFLICTING_DATA",
+              "count": 1
+            },
+            {
+              "expected": "INSUFFICIENT_DATA",
+              "predicted": "EXACT_MATCH",
+              "count": 1
+            },
+            {
+              "expected": "INSUFFICIENT_DATA",
+              "predicted": "INSUFFICIENT_DATA",
+              "count": 3
+            },
+            {
+              "expected": "LIKELY_MATCH",
+              "predicted": "LIKELY_MATCH",
+              "count": 9
+            },
+            {
+              "expected": "NO_MATCH",
+              "predicted": "NO_MATCH",
+              "count": 10
+            },
+            {
+              "expected": "SEARCH_INCOMPLETE",
+              "predicted": "SEARCH_INCOMPLETE",
+              "count": 4
+            }
+          ]
+        },
+        "deltas": {
+          "true_positive": 11,
+          "false_positive": 0,
+          "false_negative": 2,
+          "precision": 1.0,
+          "recall": 0.8461538461538461,
+          "f1": 0.9166666666666666
+        },
+        "volume": {
+          "supplied_inventory_rows": 5166,
+          "examined_rows": 1172,
+          "document_fields": 148
+        },
+        "search_paths": {
+          "filtered_subset": 1,
+          "fixture_partial": 2,
+          "fixture_timeout": 1,
+          "full_table": 27,
+          "not_searched": 10,
+          "verified_identifier": 23
+        },
+        "timings": {
+          "candidate_search": {
+            "samples": 320,
+            "mean_ms": 0.2905268862377852,
+            "median_ms": 0.0635501928627491,
+            "p95_ms": 0.19510043784976006
+          },
+          "fuzzy_search": {
+            "samples": 145,
+            "mean_ms": 0.3271820794405608,
+            "median_ms": 0.062000006437301636,
+            "p95_ms": 0.19040005281567574
+          },
+          "inventory_lookup": {
+            "samples": 75,
+            "mean_ms": 0.39158130685488385,
+            "median_ms": 0.00890018418431282,
+            "p95_ms": 4.119100049138069
+          },
+          "scoring": {
+            "samples": 320,
+            "mean_ms": 0.41192811622750014,
+            "median_ms": 0.1931500155478716,
+            "p95_ms": 0.42269984260201454
+          },
+          "secondary_lookup": {
+            "samples": 150,
+            "mean_ms": 0.008619306609034538,
+            "median_ms": 0.007899943739175797,
+            "p95_ms": 0.011300202459096909
+          },
+          "total": {
+            "samples": 320,
+            "mean_ms": 1.0977181285852566,
+            "median_ms": 0.6592497229576111,
+            "p95_ms": 1.3188999146223068
+          }
+        }
+      }
+    },
+    "scope": "Történeti implementáció; nem aktuális forrásbizonyíték."
+  },
+  "clean_benchmark": {
+    "evidence_type": "VERIFIED_FROM_LOG",
+    "source": "evaluation/stabilization_2026-11-14/clean_inventory/matching_postgres.json",
+    "passed": 14,
+    "failed": 2,
+    "duration_ms": 1589.6038999781013,
+    "disagreements": [
+      {
+        "document_id": "D05",
+        "expected_category": "AMBIGUOUS_MATCH",
+        "actual_category": "SEARCH_INCOMPLETE",
+        "checks": {
+          "match_category": false,
+          "identity": true,
+          "field_differences": true,
+          "actions": true,
+          "review": true
+        }
+      },
+      {
+        "document_id": "D15",
+        "expected_category": "CONFLICTING_DATA",
+        "actual_category": "MULTIPLE_ASSETS",
+        "checks": {
+          "match_category": false,
+          "identity": true,
+          "field_differences": true,
+          "actions": true,
+          "review": true
+        }
+      }
+    ]
+  },
+  "logical_performance": {
+    "evidence_type": "VERIFIED_FROM_LOG",
+    "source": "evaluation/stabilization_2026-11-14/performance.json",
+    "rows": [
+      {
+        "pages": 1,
+        "occurrences": 11,
+        "mean_ms": 7.756959972903132,
+        "max_ms": 8.774900110438466,
+        "repeats": 5,
+        "scope": "synthetic repeated-page occurrences, fixture repository, no parser/LLM/network"
+      },
+      {
+        "pages": 10,
+        "occurrences": 110,
+        "mean_ms": 26.460959995165467,
+        "max_ms": 37.904900033026934,
+        "repeats": 5,
+        "scope": "synthetic repeated-page occurrences, fixture repository, no parser/LLM/network"
+      },
+      {
+        "pages": 100,
+        "occurrences": 1100,
+        "mean_ms": 205.84924002178013,
+        "max_ms": 211.51870000176132,
+        "repeats": 5,
+        "scope": "synthetic repeated-page occurrences, fixture repository, no parser/LLM/network"
+      }
+    ],
+    "timer_implementation": "NOT_AVAILABLE",
+    "individual_samples": "NOT_AVAILABLE",
+    "stddev": "NOT_AVAILABLE",
+    "min_ms": "NOT_AVAILABLE",
+    "cpu_ram": "NOT_AVAILABLE",
+    "scope_limitation": "Belső ismételt mezőelőfordulás/fixture próba; pontos timerhatár nem rekonstruálható a mentett fájlokból; nincs parser/OCR/LLM/valódi PG."
+  },
+  "postgres_query_benchmark": {
+    "source": "evaluation/stabilization_2026-11-14/inventory_search_benchmark.json",
+    "evidence_type": "VERIFIED_FROM_LOG",
+    "report": {
+      "generated_at_utc": "2026-11-14T21:45:52.173181+00:00",
+      "rows": 4000,
+      "repeats": 50,
+      "warmup_iterations": 5,
+      "implementation_sha256": "d75badeb33bf74a8e5c2fd448a94aa469d6cfcea7db4ac22e29a621bda83ca65",
+      "benchmark_source_sha256": "8d0efe6a31c97c9becf575a863ea27d7155da09c3163570d6ffabc08d9f19315",
+      "measurement_scope": "Isolated PostgreSQL; existing read-only connection/snapshot; schema audit and connection setup excluded for every mode.",
+      "baseline": "Previous OR inventory_number/item_code SQL with the original sentinel cutoff. Query stage only, not a replay of the old full application.",
+      "stats": {
+        "previous_or_lookup": {
+          "complete_for_scope": false,
+          "truncated": true,
+          "materialized_rows": 2,
+          "returned_rows": 2
+        },
+        "primary_inventory_lookup": {
+          "complete_for_scope": true,
+          "truncated": false,
+          "materialized_rows": 1,
+          "returned_rows": 1
+        },
+        "fuzzy_fallback": {
+          "complete_for_scope": false,
+          "truncated": true,
+          "materialized_rows": 1003,
+          "returned_rows": 1
+        }
+      },
+      "timings": {
+        "previous_or_lookup": {
+          "samples": 50,
+          "mean_ms": 2.1312119998037815,
+          "median_ms": 2.0944499410688877,
+          "p95_ms": 2.3797000758349895
+        },
+        "primary_inventory_lookup": {
+          "samples": 50,
+          "mean_ms": 0.5961159849539399,
+          "median_ms": 0.5786999827250838,
+          "p95_ms": 0.7390000391751528
+        },
+        "fuzzy_fallback": {
+          "samples": 50,
+          "mean_ms": 36.837724009528756,
+          "median_ms": 36.76094999536872,
+          "p95_ms": 38.51029998622835
+        }
+      },
+      "primary_minus_previous_mean_ms": -1.5350960148498416
+    },
+    "benchmark_source_hash_matches": true,
+    "implementation_matches_matching": true
+  },
+  "scalability": {
+    "source": "evaluation/stabilization_2026-11-14/clean_inventory/scalability.json",
+    "evidence_type": "VERIFIED_FROM_LOG",
+    "report": {
+      "environment": "isolated PostgreSQL, concurrent loaders, single run; not a general performance guarantee",
+      "count": 10000,
+      "generation_ms": 216.16600011475384,
+      "load_outcomes": [
+        {
+          "database": "inventory_ai_clean",
+          "operation": "load",
+          "dry_run": false,
+          "status": "loaded",
+          "record_count": 10000,
+          "planned_count": 10000,
+          "canonical_dataset_sha256": "d79050e42368cc08d12273df5a478c608eb5f60bf220ddf4daa660e98d30180c",
+          "duration_ms": 1441.8202000670135
+        },
+        {
+          "database": "inventory_ai_clean",
+          "operation": "load",
+          "dry_run": false,
+          "status": "already_loaded",
+          "record_count": 10000,
+          "planned_count": 10000,
+          "canonical_dataset_sha256": "d79050e42368cc08d12273df5a478c608eb5f60bf220ddf4daa660e98d30180c",
+          "duration_ms": 1931.8703999742866
+        }
+      ],
+      "verification": {
+        "database": "inventory_ai_clean",
+        "read_only": true,
+        "schema_compatible": true,
+        "constraints_verified": true,
+        "checks": {
+          "clean_inventory_format": true,
+          "clean_quantity_one": true,
+          "clean_name_nonblank": true,
+          "clean_item_nonblank": true,
+          "clean_location_nonblank": true,
+          "clean_purchase_nonnegative": true,
+          "clean_depreciation_nonnegative": true,
+          "clean_current_nonnegative": true,
+          "clean_currency_code": true
+        },
+        "unique_keys": [
+          [
+            "inventory_number"
+          ]
+        ],
+        "not_null_columns": [
+          "activation_date",
+          "currency",
+          "current_value",
+          "depreciation",
+          "inventory_number",
+          "item_code",
+          "location",
+          "name",
+          "purchase_value",
+          "quantity",
+          "sub_code"
+        ],
+        "errors": [],
+        "validation_passed": true,
+        "record_count": 10000,
+        "unique_inventory_numbers": 10000,
+        "violations": {
+          "record_count": 0,
+          "duplicate_inventory_numbers": 0,
+          "invalid_inventory_numbers": 0,
+          "invalid_quantities": 0,
+          "invalid_names": 0,
+          "invalid_locations": 0,
+          "invalid_currencies": 0,
+          "financial_relationship": 0,
+          "catalog_mismatch": 0,
+          "price_band": 0,
+          "invalid_dates": 0,
+          "depreciation_rule": 0,
+          "canonical_identifiers": 0,
+          "category_distribution": 0
+        },
+        "category_counts": {
+          "laptop": 3000,
+          "desktop": 2000,
+          "monitor": 2000,
+          "printer": 1000,
+          "switch": 400,
+          "router": 300,
+          "network": 300,
+          "projector": 400,
+          "server": 300,
+          "office": 300
+        },
+        "model_counts": {
+          "Dell Latitude 5540": 600,
+          "Dell Latitude 5550": 600,
+          "Lenovo ThinkPad T14 Gen 4": 600,
+          "HP EliteBook 840 G10": 600,
+          "HP ProBook 450 G10": 600,
+          "Dell OptiPlex 7010": 667,
+          "Lenovo ThinkCentre M70q": 667,
+          "HP EliteDesk 800 G6": 666,
+          "Dell UltraSharp U2723QE": 667,
+          "Dell P2422H": 667,
+          "HP E24 G4": 666,
+          "HP LaserJet Pro M404dn": 334,
+          "HP LaserJet Pro M405dn": 333,
+          "Brother HL-L5200DW": 333,
+          "Cisco Catalyst 9200": 200,
+          "Cisco Catalyst 2960": 200,
+          "Cisco ISR 1100": 150,
+          "MikroTik RB4011": 150,
+          "Ubiquiti UniFi U6 Pro": 150,
+          "TP-Link Omada EAP245": 150,
+          "Epson EB-FH52": 200,
+          "BenQ MW550": 200,
+          "Dell PowerEdge R450": 150,
+          "HPE ProLiant DL360 Gen10": 150,
+          "Fujitsu ScanSnap S1300i": 150,
+          "APC Back-UPS Pro BR900": 150
+        },
+        "location_counts": {
+          "LIB": 1990,
+          "KGK": 2029,
+          "KANDÓ": 1968,
+          "BARK": 2023,
+          "NIK": 1990
+        },
+        "repeated_item_codes": 26,
+        "dataset_hash_verified": true,
+        "canonical_dataset_sha256": "d79050e42368cc08d12273df5a478c608eb5f60bf220ddf4daa660e98d30180c",
+        "duration_ms": 686.5160998422652
+      },
+      "exact_lookup_ms": 54.36609988100827,
+      "implementation_sha256": "ef4c6b8a9f140db5220f5879573d0107130a09e0af82d2e7520bfa09b9dea9ed"
+    }
+  },
+  "data_preservation": {
+    "evidence_type": "VERIFIED_FROM_LOG",
+    "source": "evaluation/stabilization_2026-11-14/verification.json",
+    "report": {
+      "verified_at": "2026-11-14T21:49:14.087699+00:00",
+      "tests": 515,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "suite_seconds": 272.363,
+      "source_files": 167,
+      "source_changed_during_tests": [],
+      "changed_existing_files_this_task": [
+        "app/document_processing/docling_parser.py",
+        "app/document_processing/extraction_service.py",
+        "app/document_processing/field_mapper.py",
+        "app/document_processing/models.py",
+        "app/document_processing/validation_service.py",
+        "app/evaluation/runner.py",
+        "app/prompts/document_extraction.txt",
+        "app/record_matching/candidate_service.py",
+        "app/record_matching/comparison_service.py",
+        "app/record_matching/matching_engine.py",
+        "app/record_matching/models.py",
+        "app/record_matching/normalization.py",
+        "app/record_matching/preparation.py",
+        "app/record_matching/reconciliation_service.py",
+        "app/record_matching/repository.py",
+        "app/record_matching/suggestion_engine.py",
+        "app/web/document_preview.py",
+        "app/web/reconciliation_preview.py",
+        "tests/test_detailed_single_asset.py",
+        "tests/test_document_processing.py",
+        "tests/test_financial_normalization.py",
+        "tests/test_inventory_clean_integration.py",
+        "tests/test_inventory_identity.py",
+        "tests/test_inventory_scalability.py",
+        "tests/test_matching_postgres.py",
+        "tests/test_record_repository.py"
+      ],
+      "protected_changes": [],
+      "database_rows": 1000,
+      "database_sha256_before_after": "3109f2e0ade6a0cc6aabb675b378b1da6e52e7c5698f3bcd4948879f5d72a9aa",
+      "reference_rows_verified": 16,
+      "live_llm_calls": 0,
+      "live_embedding_calls": 0,
+      "qdrant_operations": 0,
+      "command": "python -X utf8 -B -m pytest -q -p no:cacheprovider --run-docling-pdf --run-matching-postgres --junitxml=.../release_run.xml"
+    },
+    "historical_only": true,
+    "limitations": "A sorhash tartalmi adatpillanatképet igazol; önmagában nem teljes DDL-/jogosultság-audit és nem mai élő DB-lekérdezés."
+  },
+  "coverage": {
+    "percent": null,
+    "evidence_type": "NOT_AVAILABLE",
+    "reason": "Coverage-mérési artefaktum nem található; pytest PASS arány nem kódlefedettség."
+  },
+  "historical_junit_reports": [
+    {
+      "source": "evaluation/clean_inventory/test_results.xml",
+      "sha256": "b4f924371cca5e3c93f1eb2c369ccfe476f5cc4fab54f8cc4f51e9dde9dac3fe",
+      "timestamp": "2026-10-18T16:10:36.938069+02:00",
+      "tests": 311,
+      "passed": 311,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 134.79
+    },
+    {
+      "source": "evaluation/configuration_check_2026-11-08_1095eed7/test_results.xml",
+      "sha256": "9aa53a1cb152bda8657844a76cb416faeb52c95c97274cb617c74ad1b62fd671",
+      "timestamp": "2026-11-08T11:54:37.903919+01:00",
+      "tests": 311,
+      "passed": 221,
+      "failures": 0,
+      "errors": 9,
+      "skipped": 81,
+      "seconds": 41.425
+    },
+    {
+      "source": "evaluation/configuration_check_2026-11-08_1095eed7/tests_attempt_02/test_results.xml",
+      "sha256": "b140518583ac9a84ea9c3238e6ea003d3c072f0a1e447fb7ba40a1cfc4a4f190",
+      "timestamp": "2026-11-08T11:56:39.653920+01:00",
+      "tests": 311,
+      "passed": 230,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 81,
+      "seconds": 33.8
+    },
+    {
+      "source": "evaluation/hybrid_integration_2026-11-08_df8b9377/offline_final.xml",
+      "sha256": "49e13c5fb1d3cb3aad5f7108d647c8fb873673192fa34428ac19d6e012ed93d2",
+      "timestamp": "2026-11-08T21:52:16.755715+01:00",
+      "tests": 30,
+      "passed": 30,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 3.909
+    },
+    {
+      "source": "evaluation/hybrid_integration_2026-11-08_df8b9377/offline_tests.xml",
+      "sha256": "96524fa478c0782bf8e01529e31467a18b8bc79dc439ff59f00c4e89cc06316a",
+      "timestamp": "2026-11-08T21:49:40.334249+01:00",
+      "tests": 30,
+      "passed": 30,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 4.129
+    },
+    {
+      "source": "evaluation/hybrid_integration_2026-11-08_df8b9377/regression_final.xml",
+      "sha256": "cb612b31d3e3cb2f70f7f4dcce90c9f2c83d269a66b8f0dab338195c662b093c",
+      "timestamp": "2026-11-08T21:57:20.093371+01:00",
+      "tests": 331,
+      "passed": 250,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 81,
+      "seconds": 41.438
+    },
+    {
+      "source": "evaluation/hybrid_integration_2026-11-08_df8b9377/regression_tests.xml",
+      "sha256": "47c669737f581407310d42188a85cd420d07f38311d8f34fa7c45e96bf9524b6",
+      "timestamp": "2026-11-08T21:50:23.050041+01:00",
+      "tests": 331,
+      "passed": 250,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 81,
+      "seconds": 48.689
+    },
+    {
+      "source": "evaluation/rag_restore_2026-11-08_90ed2390/preflight_tests.xml",
+      "sha256": "77383b1438a20a73fe5f8339546df287767b1afa9706e384ae74dd0fe5661a65",
+      "timestamp": "2026-11-08T16:45:27.374369+01:00",
+      "tests": 10,
+      "passed": 10,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 1.493
+    },
+    {
+      "source": "evaluation/results/test_results.xml",
+      "sha256": "017a916275b0f24fba5c0a1dda97beb2f7a1d11fd2478e937b1429b8eee7d163",
+      "timestamp": "2026-10-17T12:02:49.376201+02:00",
+      "tests": 202,
+      "passed": 202,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 44.179
+    },
+    {
+      "source": "evaluation/stabilization_2026-11-14/test_results.xml",
+      "sha256": "327471ca77a07b4fa18d01c52e08599067f44eb703d649b93cc1ea8e9f70f934",
+      "timestamp": "2026-11-14T22:43:05.194567+01:00",
+      "tests": 515,
+      "passed": 515,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 272.363
+    }
+  ],
+  "historical_live_checks": [
+    {
+      "source": "evaluation/hybrid_integration_2026-11-08_df8b9377/live_checks.json",
+      "sha256": "e242a80d251f9ea547fa6f16eecc5c146b2a028ec3d8b9022887414da47edd23",
+      "evidence_type": "VERIFIED_FROM_LOG",
+      "status": "passed",
+      "scope": "Történeti funkcionális élő próbák; nem a 15 kézi PDF-kör.",
+      "counts": {
+        "chat_successes": 16,
+        "embedding_successes": 4,
+        "qdrant_points": 51
+      },
+      "questions": [
+        "How many inventory items are stored in the database?",
+        "How can I troubleshoot a docking station whose ports are not working?",
+        "Where is inventory item L-00502, what are its name and item_code, and how do I perform its monitor self-test?",
+        "Where is inventory item L-00703, what are its name and item_code, and what should I do when the printer displays No Paper?",
+        "Where is inventory item L-00901, what are its name and item_code, and how should I clean its projector air filter?",
+        "Where is inventory item L-00001, what are its name and item_code, and how should I troubleshoot its battery?"
+      ]
+    },
+    {
+      "source": "evaluation/rag_restore_2026-11-08_90ed2390/live_checks.json",
+      "sha256": "ede96a0bcd14001b4eac24bc3307735b8e7c0808cb978acfd5f0cc3cb3bcc516",
+      "evidence_type": "VERIFIED_FROM_LOG",
+      "status": "passed",
+      "scope": "Történeti funkcionális élő próbák; nem a 15 kézi PDF-kör.",
+      "counts": {
+        "chat_succeeded": 8,
+        "embedding_succeeded": 4,
+        "points_after_checks": 40
+      },
+      "questions": [
+        "How many inventory items are stored in the database?",
+        "How can I troubleshoot a printer that is not responding?",
+        "Where is inventory item L-00001 located, what is its name, and how should I troubleshoot the laptop if it will not turn on?"
+      ]
+    }
+  ]
+}

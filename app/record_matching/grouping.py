@@ -1,4 +1,5 @@
 """Conservative source-based grouping. No database values enter this step."""
+# [AI7] Codex-assisted implementation.
 from collections import defaultdict
 import re
 

@@ -1,4 +1,5 @@
 """Docling adapter. No database, LLM or frontend dependencies."""
+# [AI7] Codex-assisted implementation.
 from io import BytesIO
 import logging
 from pathlib import PurePosixPath

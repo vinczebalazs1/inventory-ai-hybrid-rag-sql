@@ -3,6 +3,7 @@
 These are deterministic field-level tests, not claims of running absent T01–T15
 original PDFs. Real parser tests are separately opt-in below.
 """
+# [AI7] Test implementation with Codex assistance.
 from copy import deepcopy
 import csv
 import io

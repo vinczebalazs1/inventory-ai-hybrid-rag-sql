@@ -1,4 +1,5 @@
 """Metric definitions are checked against manually computed small examples."""
+# [AI7] Test implementation with Codex assistance.
 from dataclasses import replace
 
 import pytest

@@ -1,4 +1,5 @@
 """Conservative normalization using schema types; raw data is never dropped."""
+# [AI7] Bug fix with Codex assistance.
 from datetime import datetime
 from decimal import Decimal, InvalidOperation
 import logging

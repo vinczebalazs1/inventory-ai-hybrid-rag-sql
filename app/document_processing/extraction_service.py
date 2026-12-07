@@ -1,4 +1,5 @@
 """Schema-independent chunk extraction, evidence checking and lossless merge."""
+# [AI7] Refined with Codex assistance.
 import json
 import logging
 from collections.abc import Iterator
